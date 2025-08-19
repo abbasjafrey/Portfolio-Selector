@@ -285,9 +285,9 @@ export const artisanConcept = (c: Context) => {
         <!-- Cinematic Hero -->
         <section class="relative h-screen flex items-center justify-center">
             <div class="absolute inset-0 parallax-container">
-                <video autoplay muted loop class="w-full h-full object-cover parallax-image">
-                    <source src="https://player.vimeo.com/external/434045526.hd.mp4?s=c27eecc69a27dbc4ff2b87d38afc35f1a9e7c02d&profile_id=175" type="video/mp4">
-                </video>
+                <img src="https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg" 
+                     alt="GFG Operations" 
+                     class="w-full h-full object-cover parallax-image">
                 <div class="video-overlay absolute inset-0"></div>
             </div>
             
@@ -348,8 +348,8 @@ export const artisanConcept = (c: Context) => {
                     
                     <div class="relative">
                         <div class="parallax-container rounded-none overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=1000&fit=crop" 
-                                 alt="The Atelier" 
+                            <img src="https://gfg.com.pk/wp-content/uploads/2019/09/socialresponsilbitity.png" 
+                                 alt="GFG Social Responsibility" 
                                  class="w-full h-auto parallax-image filter grayscale contrast-125">
                         </div>
                         <div class="absolute -bottom-8 -left-8 bg-white p-8 shadow-2xl">
@@ -378,8 +378,8 @@ export const artisanConcept = (c: Context) => {
                     <div class="grid md:grid-cols-12 gap-8 items-center">
                         <div class="md:col-span-7">
                             <div class="story-card parallax-container">
-                                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&h=800&fit=crop" 
-                                     alt="Cherat Cement" 
+                                <img src="https://gfg.com.pk/cccl/wp-content/uploads/2020/01/P5180535-min-1024x768.jpg" 
+                                     alt="Cherat Cement Plant" 
                                      class="w-full parallax-image filter grayscale">
                                 <div class="absolute bottom-0 left-0 p-12 text-white">
                                     <span class="text-xs tracking-[0.3em] uppercase opacity-80">Chapter One</span>
@@ -451,8 +451,8 @@ export const artisanConcept = (c: Context) => {
                         </div>
                         <div class="md:col-span-7 order-1 md:order-2">
                             <div class="story-card parallax-container">
-                                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&h=800&fit=crop" 
-                                     alt="Cherat Packaging" 
+                                <img src="https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg" 
+                                     alt="Cherat Packaging Operations" 
                                      class="w-full parallax-image filter grayscale">
                                 <div class="absolute bottom-0 right-0 p-12 text-white text-right">
                                     <span class="text-xs tracking-[0.3em] uppercase opacity-80">Chapter Two</span>
@@ -470,7 +470,7 @@ export const artisanConcept = (c: Context) => {
                     <div class="grid md:grid-cols-12 gap-8 items-center">
                         <div class="md:col-span-7">
                             <div class="story-card parallax-container">
-                                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1200&h=800&fit=crop" 
+                                <img src="https://gfg.com.pk/msm/wp-content/uploads/2019/11/aboutus.png" 
                                      alt="Mirpurkhas Sugar Mills" 
                                      class="w-full parallax-image filter grayscale">
                                 <div class="absolute bottom-0 left-0 p-12 text-white">
@@ -543,8 +543,8 @@ export const artisanConcept = (c: Context) => {
                         </div>
                         <div class="md:col-span-7 order-1 md:order-2">
                             <div class="story-card parallax-container">
-                                <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1200&h=800&fit=crop" 
-                                     alt="Greaves Pakistan" 
+                                <img src="https://gfg.com.pk/wp-content/uploads/2021/10/GPPL-MainBanner.png" 
+                                     alt="Greaves Pakistan Engineering" 
                                      class="w-full parallax-image filter grayscale">
                                 <div class="absolute bottom-0 right-0 p-12 text-white text-right">
                                     <span class="text-xs tracking-[0.3em] uppercase opacity-80">Chapter Four</span>
@@ -574,9 +574,9 @@ export const artisanConcept = (c: Context) => {
                 <div class="grid md:grid-cols-3 gap-12">
                     <div class="text-center">
                         <div class="mb-8">
-                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop" 
-                                 alt="Founder" 
-                                 class="w-48 h-48 mx-auto rounded-full filter grayscale">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2019/09/ceo.jpg" 
+                                 alt="Ghulam Faruque Khan - Founder" 
+                                 class="w-48 h-48 mx-auto rounded-full object-cover filter grayscale">
                         </div>
                         <h3 class="text-2xl mb-2" style="font-family: 'Cormorant Garamond', serif;">
                             Ghulam Faruque Khan
@@ -589,9 +589,9 @@ export const artisanConcept = (c: Context) => {
                     
                     <div class="text-center">
                         <div class="mb-8">
-                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300&h=300&fit=crop" 
-                                 alt="Chairman" 
-                                 class="w-48 h-48 mx-auto rounded-full filter grayscale">
+                            <img src="https://gfg.com.pk/cccl/wp-content/uploads/2020/10/Omar-Sb-150x150.jpg" 
+                                 alt="Omar Faruque - Chairman" 
+                                 class="w-48 h-48 mx-auto rounded-full object-cover scale-150 filter grayscale">
                         </div>
                         <h3 class="text-2xl mb-2" style="font-family: 'Cormorant Garamond', serif;">
                             Omar Faruque
@@ -604,16 +604,16 @@ export const artisanConcept = (c: Context) => {
                     
                     <div class="text-center">
                         <div class="mb-8">
-                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=300&fit=crop" 
-                                 alt="CEO" 
-                                 class="w-48 h-48 mx-auto rounded-full filter grayscale">
+                            <img src="https://gfg.com.pk/cccl/wp-content/uploads/2020/10/Azam-Sb-150x150.jpg" 
+                                 alt="Azam Faruque - CEO" 
+                                 class="w-48 h-48 mx-auto rounded-full object-cover scale-150 filter grayscale">
                         </div>
                         <h3 class="text-2xl mb-2" style="font-family: 'Cormorant Garamond', serif;">
-                            Sarah Ahmed
+                            Azam Faruque
                         </h3>
-                        <p class="text-xs tracking-[0.2em] uppercase text-gray-500 mb-4">Chief Executive</p>
+                        <p class="text-xs tracking-[0.2em] uppercase text-gray-500 mb-4">Chief Executive Officer</p>
                         <p class="editorial-text text-gray-600">
-                            Orchestrating operational excellence with an artist's attention to detail.
+                            Driving operational excellence and strategic growth initiatives.
                         </p>
                     </div>
                 </div>
@@ -712,8 +712,8 @@ export const artisanConcept = (c: Context) => {
                     </div>
                     
                     <div class="relative">
-                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=1000&fit=crop" 
-                             alt="Vision" 
+                        <img src="https://gfg.com.pk/wp-content/uploads/2024/03/GAC-website-Title-Page.jpg" 
+                             alt="GFG Vision" 
                              class="w-full filter grayscale contrast-125">
                         <div class="absolute -bottom-8 -right-8 bg-black text-white p-8">
                             <p class="text-6xl font-light" style="font-family: 'Cormorant Garamond', serif; color: var(--gfg-gold);">

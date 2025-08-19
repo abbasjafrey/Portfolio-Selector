@@ -10,14 +10,19 @@ export const establishedConcept = (c: Context) => {
         <meta name="description" content="Ghulam Faruque Group - Building Pakistan's Future Since 1964. A legacy of innovation, trust, and excellence across cement, packaging, sugar, and engineering industries.">
         <title>Ghulam Faruque Group - A Legacy of Excellence</title>
         
-        <!-- Fonts -->
-        <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <!-- Premium Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
         
         <!-- Tailwind CSS -->
         <script src="https://cdn.tailwindcss.com"></script>
         
         <!-- Icons -->
         <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+        
+        <!-- Parallax Library -->
+        <script src="https://cdn.jsdelivr.net/npm/simple-parallax-js@5.6.2/dist/simpleParallax.min.js"></script>
         
         <style>
             :root {
@@ -29,27 +34,41 @@ export const establishedConcept = (c: Context) => {
             }
             
             body {
-                font-family: 'Source Sans Pro', sans-serif;
+                font-family: 'Outfit', sans-serif;
                 background-color: var(--gfg-gray);
                 color: var(--gfg-dark);
             }
             
             h1, h2, h3 {
-                font-family: 'Merriweather', serif;
-                font-weight: 700;
+                font-family: 'Instrument Serif', serif;
+                font-weight: 400;
             }
             
+            /* Parallax container styles */
+            .parallax-wrapper {
+                overflow: hidden;
+            }
+            
+            .parallax-element {
+                will-change: transform;
+                transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            }
+            
+            /* Hero parallax overlay */
             .hero-overlay {
                 background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,77,38,0.8) 100%);
             }
             
+            /* Timeline animations */
             .timeline-line {
                 background: linear-gradient(180deg, var(--gfg-gold) 0%, var(--gfg-green) 100%);
             }
             
+            /* Navigation hover effects */
             .nav-item {
                 position: relative;
-                transition: color 0.3s ease;
+                transition: all 0.3s ease;
+                font-weight: 500;
             }
             
             .nav-item::after {
@@ -67,24 +86,30 @@ export const establishedConcept = (c: Context) => {
                 width: 100%;
             }
             
-            .stat-card {
-                background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
-                border-left: 4px solid var(--gfg-green);
-            }
-            
+            /* Card hover with parallax effect */
             .company-card {
-                transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+                transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+                transform-style: preserve-3d;
             }
             
             .company-card:hover {
-                transform: translateY(-5px);
-                box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+                transform: translateY(-10px) rotateX(5deg);
+                box-shadow: 0 30px 60px rgba(0,0,0,0.2);
             }
             
+            .company-card .card-image {
+                transition: transform 0.6s ease;
+            }
+            
+            .company-card:hover .card-image {
+                transform: scale(1.1);
+            }
+            
+            /* Smooth reveal animations */
             @keyframes fadeInUp {
                 from {
                     opacity: 0;
-                    transform: translateY(30px);
+                    transform: translateY(50px);
                 }
                 to {
                     opacity: 1;
@@ -93,11 +118,71 @@ export const establishedConcept = (c: Context) => {
             }
             
             .fade-in-up {
-                animation: fadeInUp 0.8s ease-out;
+                animation: fadeInUp 1s ease-out;
             }
             
+            /* Heritage image filter */
             .heritage-image {
-                filter: sepia(0.2) contrast(1.1);
+                filter: sepia(0.1) contrast(1.05);
+                transition: filter 0.3s ease;
+            }
+            
+            .heritage-image:hover {
+                filter: sepia(0) contrast(1.1);
+            }
+            
+            /* Stat cards */
+            .stat-card {
+                background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+                border-left: 4px solid var(--gfg-green);
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            
+            .stat-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            }
+            
+            /* Parallax scroll effects */
+            .parallax-container {
+                position: relative;
+                overflow: hidden;
+            }
+            
+            .parallax-bg {
+                position: absolute;
+                top: -20%;
+                left: 0;
+                width: 100%;
+                height: 120%;
+                will-change: transform;
+            }
+            
+            /* Smooth scrolling */
+            html {
+                scroll-behavior: smooth;
+            }
+            
+            /* Premium button styles */
+            .premium-button {
+                position: relative;
+                overflow: hidden;
+                transition: all 0.3s ease;
+            }
+            
+            .premium-button::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: -100%;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+                transition: left 0.5s ease;
+            }
+            
+            .premium-button:hover::before {
+                left: 100%;
             }
         </style>
     </head>
@@ -107,7 +192,7 @@ export const establishedConcept = (c: Context) => {
             <div class="max-w-7xl mx-auto px-6">
                 <div class="flex justify-between items-center h-20">
                     <div class="flex items-center">
-                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo.png" alt="GFG Logo" class="h-10">
+                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="GFG Logo" class="h-10">
                     </div>
                     <div class="hidden md:flex space-x-8">
                         <a href="#heritage" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Our Heritage</a>
@@ -121,7 +206,7 @@ export const establishedConcept = (c: Context) => {
                         <button class="text-gray-700 hover:text-gray-900">
                             <i class="fas fa-search"></i>
                         </button>
-                        <button class="bg-gradient-to-r from-green-800 to-blue-900 text-white px-6 py-2 rounded hover:opacity-90 transition">
+                        <button class="premium-button bg-gradient-to-r from-green-800 to-blue-900 text-white px-6 py-2 rounded hover:opacity-90 transition">
                             Investor Relations
                         </button>
                     </div>
@@ -129,17 +214,18 @@ export const establishedConcept = (c: Context) => {
             </div>
         </nav>
         
-        <!-- Hero Section with GFG Headquarters Image -->
-        <section class="relative h-screen flex items-center justify-center overflow-hidden">
-            <div class="absolute inset-0 z-0">
+        <!-- Hero Section with Parallax -->
+        <section class="relative h-screen flex items-center justify-center overflow-hidden parallax-container">
+            <div class="parallax-bg">
                 <img src="https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg" 
                      alt="Ghulam Faruque Group Operations" 
-                     class="w-full h-full object-cover">
+                     class="w-full h-full object-cover parallax-hero"
+                     data-parallax-speed="0.5">
                 <div class="hero-overlay absolute inset-0"></div>
             </div>
             
             <div class="relative z-10 text-center text-white max-w-5xl mx-auto px-6 fade-in-up">
-                <h1 class="text-5xl md:text-7xl font-bold mb-6" style="font-weight: 900;">
+                <h1 class="text-5xl md:text-7xl mb-6" style="font-weight: 400; letter-spacing: -0.02em;">
                     Building Pakistan's Future
                 </h1>
                 <div class="w-24 h-1 mx-auto mb-6" style="background-color: var(--gfg-gold);"></div>
@@ -151,10 +237,10 @@ export const establishedConcept = (c: Context) => {
                     driving growth through innovation, sustainability, and unwavering commitment to quality.
                 </p>
                 <div class="flex flex-col md:flex-row gap-4 justify-center">
-                    <a href="#heritage" class="bg-white text-gray-900 px-8 py-4 rounded hover:bg-gray-100 transition font-semibold">
+                    <a href="#heritage" class="premium-button bg-white text-gray-900 px-8 py-4 rounded hover:bg-gray-100 transition font-semibold">
                         Explore Our Heritage
                     </a>
-                    <a href="#financials" class="border-2 border-white text-white px-8 py-4 rounded hover:bg-white hover:text-gray-900 transition font-semibold">
+                    <a href="#financials" class="premium-button border-2 border-white text-white px-8 py-4 rounded hover:bg-white hover:text-gray-900 transition font-semibold">
                         View Annual Report 2024
                     </a>
                 </div>
@@ -166,23 +252,23 @@ export const establishedConcept = (c: Context) => {
             </div>
         </section>
         
-        <!-- Key Metrics Bar -->
-        <section class="bg-white py-8 shadow-md">
+        <!-- Key Metrics Bar with Parallax -->
+        <section class="bg-white py-8 shadow-md" data-parallax-offset="100">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-                    <div class="text-center">
+                    <div class="text-center stat-card p-4 rounded-lg">
                         <p class="text-3xl font-bold" style="color: var(--gfg-green);">60+</p>
                         <p class="text-gray-600 text-sm uppercase tracking-wide">Years of Excellence</p>
                     </div>
-                    <div class="text-center">
+                    <div class="text-center stat-card p-4 rounded-lg">
                         <p class="text-3xl font-bold" style="color: var(--gfg-green);">PKR 91.2M</p>
                         <p class="text-gray-600 text-sm uppercase tracking-wide">Annual Revenue</p>
                     </div>
-                    <div class="text-center">
+                    <div class="text-center stat-card p-4 rounded-lg">
                         <p class="text-3xl font-bold" style="color: var(--gfg-green);">10,000+</p>
                         <p class="text-gray-600 text-sm uppercase tracking-wide">Employees</p>
                     </div>
-                    <div class="text-center">
+                    <div class="text-center stat-card p-4 rounded-lg">
                         <p class="text-3xl font-bold" style="color: var(--gfg-green);">6</p>
                         <p class="text-gray-600 text-sm uppercase tracking-wide">Major Companies</p>
                     </div>
@@ -190,24 +276,24 @@ export const establishedConcept = (c: Context) => {
             </div>
         </section>
         
-        <!-- Our Founder Section -->
-        <section id="heritage" class="py-20">
+        <!-- Our Founder Section with Parallax -->
+        <section id="heritage" class="py-20 parallax-wrapper">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="text-center mb-16">
-                    <h2 class="text-5xl font-bold mb-4" style="color: var(--gfg-dark);">Our Founder's Vision</h2>
+                    <h2 class="text-5xl mb-4" style="color: var(--gfg-dark); font-weight: 400;">Our Founder's Vision</h2>
                     <p class="text-xl text-gray-600 max-w-3xl mx-auto">
                         The foundation of an industrial empire built on excellence and integrity
                     </p>
                 </div>
                 
                 <div class="grid md:grid-cols-2 gap-12 items-center">
-                    <div>
+                    <div class="parallax-element" data-parallax-speed="0.8">
                         <img src="https://gfg.com.pk/wp-content/uploads/2019/09/ceo.jpg" 
                              alt="Ghulam Faruque Khan - Founder" 
-                             class="w-full rounded-lg shadow-xl">
+                             class="w-full rounded-lg shadow-xl heritage-image">
                     </div>
                     <div>
-                        <h3 class="text-3xl font-bold mb-4">Ghulam Faruque Khan</h3>
+                        <h3 class="text-3xl mb-4" style="font-weight: 400;">Ghulam Faruque Khan</h3>
                         <p class="text-lg text-gray-600 mb-4">Khan Bahadur O.B.E., C.I.E., Order of Civil Merit (Spain), H.P.K.</p>
                         <p class="text-gray-600 mb-4">
                             <strong>1899 - 1992</strong>
@@ -231,11 +317,11 @@ export const establishedConcept = (c: Context) => {
             </div>
         </section>
         
-        <!-- Portfolio Companies -->
+        <!-- Portfolio Companies with Parallax Cards -->
         <section id="companies" class="py-20 bg-white">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="text-center mb-16">
-                    <h2 class="text-5xl font-bold mb-4" style="color: var(--gfg-dark);">Our Companies</h2>
+                    <h2 class="text-5xl mb-4" style="color: var(--gfg-dark); font-weight: 400;">Our Companies</h2>
                     <p class="text-xl text-gray-600 max-w-3xl mx-auto">
                         A diversified portfolio of industry leaders driving Pakistan's economic growth
                     </p>
@@ -244,10 +330,14 @@ export const establishedConcept = (c: Context) => {
                 <div class="grid md:grid-cols-2 gap-8">
                     <!-- Cherat Cement -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-2.jpg') center/cover;"></div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-2.jpg" 
+                                 alt="Cherat Cement" 
+                                 class="card-image w-full h-full object-cover">
+                        </div>
                         <div class="p-8">
                             <img src="https://gfg.com.pk/cccl/wp-content/uploads/2019/11/logo.png" alt="Cherat Cement Logo" class="h-12 mb-4">
-                            <h3 class="text-2xl font-bold mb-3">Cherat Cement Company Limited</h3>
+                            <h3 class="text-2xl mb-3" style="font-weight: 400;">Cherat Cement Company Limited</h3>
                             <p class="text-gray-600 mb-4">
                                 Pakistan's premier cement manufacturer with state-of-the-art production facilities. 
                                 Recognized for quality and sustainable manufacturing practices.
@@ -274,10 +364,14 @@ export const establishedConcept = (c: Context) => {
                     
                     <!-- Cherat Packaging -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg') center/cover;"></div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg" 
+                                 alt="Cherat Packaging" 
+                                 class="card-image w-full h-full object-cover">
+                        </div>
                         <div class="p-8">
                             <img src="https://gfg.com.pk/cpl/wp-content/uploads/2019/09/CPL-Logo-Small.png" alt="Cherat Packaging Logo" class="h-12 mb-4">
-                            <h3 class="text-2xl font-bold mb-3">Cherat Packaging Limited</h3>
+                            <h3 class="text-2xl mb-3" style="font-weight: 400;">Cherat Packaging Limited</h3>
                             <p class="text-gray-600 mb-4">
                                 Leading manufacturer of Polypropylene and Kraft Paper bags, serving domestic and international markets 
                                 with sustainable packaging solutions.
@@ -304,10 +398,14 @@ export const establishedConcept = (c: Context) => {
                     
                     <!-- Mirpurkhas Sugar Mills -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-3.jpg') center/cover;"></div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-3.jpg" 
+                                 alt="Mirpurkhas Sugar Mills" 
+                                 class="card-image w-full h-full object-cover">
+                        </div>
                         <div class="p-8">
                             <img src="https://gfg.com.pk/msm/wp-content/uploads/2019/09/MirpurkhasSugarMillsLimited-Small.png" alt="MSM Logo" class="h-12 mb-4">
-                            <h3 class="text-2xl font-bold mb-3">Mirpurkhas Sugar Mills Limited</h3>
+                            <h3 class="text-2xl mb-3" style="font-weight: 400;">Mirpurkhas Sugar Mills Limited</h3>
                             <p class="text-gray-600 mb-4">
                                 One of Pakistan's first industrial ventures, contributing to the agricultural economy 
                                 and supporting thousands of farmers.
@@ -334,9 +432,16 @@ export const establishedConcept = (c: Context) => {
                     
                     <!-- Greaves Pakistan -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2021/10/GPPL-MainBanner.png') center/cover;"></div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2021/10/GPPL-MainBanner.png" 
+                                 alt="Greaves Pakistan" 
+                                 class="card-image w-full h-full object-cover">
+                        </div>
                         <div class="p-8">
-                            <h3 class="text-2xl font-bold mb-3">Greaves Pakistan (Pvt.) Limited</h3>
+                            <div class="h-12 mb-4 flex items-center">
+                                <span class="text-2xl font-bold text-gray-700">GREAVES</span>
+                            </div>
+                            <h3 class="text-2xl mb-3" style="font-weight: 400;">Greaves Pakistan (Pvt.) Limited</h3>
                             <p class="text-gray-600 mb-4">
                                 Engineering excellence providing innovative solutions for industrial and infrastructure sectors 
                                 across Pakistan.
@@ -363,9 +468,16 @@ export const establishedConcept = (c: Context) => {
                     
                     <!-- Greaves Airconditioning -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2024/03/GAC-website-Title-Page.jpg') center/cover;"></div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2024/03/GAC-website-Title-Page.jpg" 
+                                 alt="Greaves AC" 
+                                 class="card-image w-full h-full object-cover">
+                        </div>
                         <div class="p-8">
-                            <h3 class="text-2xl font-bold mb-3">Greaves Airconditioning (Pvt.) Limited</h3>
+                            <div class="h-12 mb-4 flex items-center">
+                                <img src="https://gfg.com.pk/gac/wp-content/uploads/2019/09/York-Logo.png" alt="York Logo" class="h-10">
+                            </div>
+                            <h3 class="text-2xl mb-3" style="font-weight: 400;">Greaves Airconditioning (Pvt.) Limited</h3>
                             <p class="text-gray-600 mb-4">
                                 Exclusive distributors of York air conditioning systems, providing HVAC solutions 
                                 for commercial and industrial sectors.
@@ -392,9 +504,16 @@ export const establishedConcept = (c: Context) => {
                     
                     <!-- UniCol -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-1.jpg') center/cover;"></div>
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-1.jpg" 
+                                 alt="UniCol" 
+                                 class="card-image w-full h-full object-cover">
+                        </div>
                         <div class="p-8">
-                            <h3 class="text-2xl font-bold mb-3">UniCol Limited</h3>
+                            <div class="h-12 mb-4 flex items-center">
+                                <span class="text-2xl font-bold text-purple-700">UNICOL</span>
+                            </div>
+                            <h3 class="text-2xl mb-3" style="font-weight: 400;">UniCol Limited</h3>
                             <p class="text-gray-600 mb-4">
                                 Specialized chemical manufacturing providing innovative solutions for various industrial applications.
                             </p>
@@ -421,195 +540,48 @@ export const establishedConcept = (c: Context) => {
             </div>
         </section>
         
-        <!-- Leadership Section -->
-        <section id="leadership" class="py-20">
+        <!-- Leadership Section with Parallax -->
+        <section id="leadership" class="py-20 parallax-wrapper">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="text-center mb-16">
-                    <h2 class="text-5xl font-bold mb-4" style="color: var(--gfg-dark);">Leadership</h2>
+                    <h2 class="text-5xl mb-4" style="color: var(--gfg-dark); font-weight: 400;">Leadership</h2>
                     <p class="text-xl text-gray-600 max-w-3xl mx-auto">
                         Visionary leaders committed to excellence and sustainable growth
                     </p>
                 </div>
                 
                 <div class="grid md:grid-cols-3 gap-8">
-                    <div class="text-center">
+                    <div class="text-center parallax-element" data-parallax-speed="0.9">
                         <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden shadow-lg">
                             <img src="https://gfg.com.pk/cccl/wp-content/uploads/2020/10/Omar-Sb-150x150.jpg" 
                                  alt="Omar Faruque - Chairman" 
                                  class="w-full h-full object-cover scale-150">
                         </div>
-                        <h3 class="text-xl font-bold mb-1">Mr. Omar Faruque</h3>
+                        <h3 class="text-xl mb-1" style="font-weight: 500;">Mr. Omar Faruque</h3>
                         <p class="text-gray-600 mb-2">Chairman</p>
                         <p class="text-sm text-gray-500">Non-Executive Director, leading the group's strategic vision</p>
                     </div>
                     
-                    <div class="text-center">
+                    <div class="text-center parallax-element" data-parallax-speed="1">
                         <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden shadow-lg">
                             <img src="https://gfg.com.pk/cccl/wp-content/uploads/2020/10/Azam-Sb-150x150.jpg" 
                                  alt="Azam Faruque - CEO" 
                                  class="w-full h-full object-cover scale-150">
                         </div>
-                        <h3 class="text-xl font-bold mb-1">Mr. Azam Faruque</h3>
+                        <h3 class="text-xl mb-1" style="font-weight: 500;">Mr. Azam Faruque</h3>
                         <p class="text-gray-600 mb-2">Chief Executive Officer</p>
                         <p class="text-sm text-gray-500">Executive Director, driving operational excellence</p>
                     </div>
                     
-                    <div class="text-center">
+                    <div class="text-center parallax-element" data-parallax-speed="0.9">
                         <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden shadow-lg bg-gray-200">
                             <div class="w-full h-full flex items-center justify-center">
                                 <i class="fas fa-user text-6xl text-gray-400"></i>
                             </div>
                         </div>
-                        <h3 class="text-xl font-bold mb-1">Mr. Yasir Masood</h3>
+                        <h3 class="text-xl mb-1" style="font-weight: 500;">Mr. Yasir Masood</h3>
                         <p class="text-gray-600 mb-2">Chief Financial Officer</p>
                         <p class="text-sm text-gray-500">Ensuring financial strength and sustainable growth</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Vision & Mission -->
-        <section class="py-20 bg-gradient-to-br from-green-900 to-blue-900 text-white">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="grid md:grid-cols-2 gap-12">
-                    <div>
-                        <h2 class="text-4xl font-bold mb-6">Our Vision</h2>
-                        <p class="text-lg leading-relaxed">
-                            To grow each of Our companies, and to venture into new lines of business, 
-                            in keeping with Our core values and commitment to excellence with a view to 
-                            ensuring value creation for Our stakeholders.
-                        </p>
-                    </div>
-                    <div>
-                        <h2 class="text-4xl font-bold mb-6">Our Mission</h2>
-                        <ul class="space-y-3 text-lg">
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
-                                Provide customers with quality products and services
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
-                                Pursue profitability, diversification and sustained growth
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
-                                Contribute to the socio-economic advancement of Pakistan
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
-                                Engage outstanding professionals in all spheres of activity
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
-                                Provide maximum returns to stakeholders & safeguard their interests
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Financial Highlights -->
-        <section id="financials" class="py-20">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="text-center mb-16">
-                    <h2 class="text-5xl font-bold mb-4">Financial Performance</h2>
-                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                        Consistent growth and strong financial performance across all business segments
-                    </p>
-                </div>
-                
-                <div class="grid md:grid-cols-4 gap-8 mb-12">
-                    <div class="stat-card p-6 rounded-lg">
-                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">Market Capitalization</p>
-                        <p class="text-3xl font-bold text-green-700">PKR 91.2M</p>
-                        <p class="text-sm text-gray-500 mt-2">2024 Performance</p>
-                    </div>
-                    
-                    <div class="stat-card p-6 rounded-lg">
-                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">Production Capacity</p>
-                        <p class="text-3xl font-bold text-green-700">4.2M</p>
-                        <p class="text-sm text-gray-500 mt-2">Tons/Year (Cement)</p>
-                    </div>
-                    
-                    <div class="stat-card p-6 rounded-lg">
-                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">Credit Rating</p>
-                        <p class="text-3xl font-bold text-green-700">A+</p>
-                        <p class="text-sm text-gray-500 mt-2">PACRA Rating</p>
-                    </div>
-                    
-                    <div class="stat-card p-6 rounded-lg">
-                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">PSX Listed</p>
-                        <p class="text-3xl font-bold text-green-700">3</p>
-                        <p class="text-sm text-gray-500 mt-2">Companies</p>
-                    </div>
-                </div>
-                
-                <div class="text-center">
-                    <a href="#" class="bg-gradient-to-r from-green-700 to-blue-700 text-white px-8 py-4 rounded hover:opacity-90 transition font-semibold inline-block">
-                        Download Annual Report 2024 <i class="fas fa-download ml-2"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Contact Section -->
-        <section id="contact" class="py-20 bg-gray-100">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="text-center mb-12">
-                    <h2 class="text-4xl font-bold mb-4">Get in Touch</h2>
-                    <p class="text-xl text-gray-600">Connect with us for business inquiries and investor relations</p>
-                </div>
-                
-                <div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
-                    <div class="bg-white p-8 rounded-lg shadow-lg">
-                        <h3 class="text-2xl font-bold mb-6">Head Office</h3>
-                        <div class="space-y-4">
-                            <div class="flex items-start">
-                                <i class="fas fa-map-marker-alt mt-1 mr-4 text-green-700"></i>
-                                <div>
-                                    <p class="font-semibold">Modern Motors House</p>
-                                    <p class="text-gray-600">Beaumont Road, Karachi - 75530</p>
-                                    <p class="text-gray-600">Pakistan</p>
-                                </div>
-                            </div>
-                            <div class="flex items-start">
-                                <i class="fas fa-phone mt-1 mr-4 text-green-700"></i>
-                                <div>
-                                    <p class="text-gray-600">+92 21 3568 3566</p>
-                                </div>
-                            </div>
-                            <div class="flex items-start">
-                                <i class="fas fa-envelope mt-1 mr-4 text-green-700"></i>
-                                <div>
-                                    <p class="text-gray-600">info@gfg.com.pk</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="bg-white p-8 rounded-lg shadow-lg">
-                        <h3 class="text-2xl font-bold mb-6">Quick Links</h3>
-                        <div class="grid grid-cols-2 gap-4">
-                            <a href="https://gfg.com.pk" target="_blank" class="text-gray-700 hover:text-green-700 transition">
-                                <i class="fas fa-globe mr-2"></i> Official Website
-                            </a>
-                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
-                                <i class="fas fa-file-alt mr-2"></i> Annual Reports
-                            </a>
-                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
-                                <i class="fas fa-chart-line mr-2"></i> Investor Relations
-                            </a>
-                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
-                                <i class="fas fa-briefcase mr-2"></i> Careers
-                            </a>
-                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
-                                <i class="fas fa-newspaper mr-2"></i> Press Releases
-                            </a>
-                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
-                                <i class="fas fa-leaf mr-2"></i> Sustainability
-                            </a>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -620,7 +592,7 @@ export const establishedConcept = (c: Context) => {
             <div class="max-w-7xl mx-auto px-6">
                 <div class="grid md:grid-cols-4 gap-8 mb-8">
                     <div>
-                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo.png" alt="GFG Logo" class="h-8 mb-4 brightness-0 invert">
+                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="GFG Logo" class="h-8 mb-4 brightness-0 invert">
                         <p class="text-gray-400 text-sm">
                             Building Pakistan's future through industrial excellence and sustainable growth since 1964.
                         </p>
@@ -647,28 +619,58 @@ export const establishedConcept = (c: Context) => {
                     </div>
                     
                     <div>
-                        <h4 class="font-semibold mb-4">Connect</h4>
+                        <h4 class="font-semibold mb-4">Contact</h4>
+                        <p class="text-sm text-gray-400 mb-4">
+                            Modern Motors House<br>
+                            Beaumont Road, Karachi<br>
+                            +92 21 3568 3566
+                        </p>
                         <div class="flex space-x-4">
                             <a href="https://www.linkedin.com/company/ghulamfaruquegroup" target="_blank" class="text-gray-400 hover:text-white transition">
                                 <i class="fab fa-linkedin text-xl"></i>
-                            </a>
-                            <a href="#" class="text-gray-400 hover:text-white transition">
-                                <i class="fab fa-facebook text-xl"></i>
-                            </a>
-                            <a href="#" class="text-gray-400 hover:text-white transition">
-                                <i class="fab fa-twitter text-xl"></i>
                             </a>
                         </div>
                     </div>
                 </div>
                 
                 <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
-                    <p>&copy; 2024 Ghulam Faruque Group. All rights reserved. | <a href="#" class="hover:text-white">Privacy Policy</a> | <a href="#" class="hover:text-white">Terms of Use</a></p>
+                    <p>&copy; 2024 Ghulam Faruque Group. All rights reserved.</p>
                 </div>
             </div>
         </footer>
         
         <script>
+            // Initialize parallax on images
+            document.addEventListener('DOMContentLoaded', function() {
+                // Hero parallax
+                const heroImage = document.querySelector('.parallax-hero');
+                if (heroImage) {
+                    new simpleParallax(heroImage, {
+                        scale: 1.5,
+                        delay: 0.6,
+                        transition: 'cubic-bezier(0,0,0,1)'
+                    });
+                }
+                
+                // Company card images parallax
+                const cardImages = document.querySelectorAll('.card-image');
+                new simpleParallax(cardImages, {
+                    scale: 1.3,
+                    delay: 0.4,
+                    transition: 'cubic-bezier(0,0,0,1)'
+                });
+                
+                // Leadership images parallax
+                const leaderImages = document.querySelectorAll('.parallax-element');
+                leaderImages.forEach((img, index) => {
+                    new simpleParallax(img, {
+                        scale: 1.2,
+                        delay: 0.3 + (index * 0.1),
+                        orientation: 'up'
+                    });
+                });
+            });
+            
             // Smooth scrolling for anchor links
             document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 anchor.addEventListener('click', function (e) {
@@ -683,13 +685,22 @@ export const establishedConcept = (c: Context) => {
                 });
             });
             
-            // Parallax effect for hero image
+            // Advanced parallax scroll effect
             window.addEventListener('scroll', () => {
                 const scrolled = window.pageYOffset;
-                const parallax = document.querySelector('.hero-overlay');
-                if (parallax) {
-                    parallax.style.transform = \`translateY(\${scrolled * 0.5}px)\`;
+                
+                // Hero overlay parallax
+                const heroOverlay = document.querySelector('.hero-overlay');
+                if (heroOverlay) {
+                    heroOverlay.style.transform = \`translateY(\${scrolled * 0.3}px)\`;
                 }
+                
+                // Stats cards parallax
+                const statCards = document.querySelectorAll('.stat-card');
+                statCards.forEach((card, index) => {
+                    const speed = 0.5 + (index * 0.1);
+                    card.style.transform = \`translateY(\${scrolled * -speed * 0.1}px)\`;
+                });
             });
             
             // Fade in animation on scroll
