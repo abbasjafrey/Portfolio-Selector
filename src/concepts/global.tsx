@@ -7,11 +7,11 @@ export const globalConcept = (c: Context) => {
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Ghulam Faruque Group - Innovating for Tomorrow. A global conglomerate driving sustainable growth through technology and innovation.">
+        <meta name="description" content="Ghulam Faruque Group - Innovating for Tomorrow. A global conglomerate driving sustainable growth through technology and innovation across Pakistan and beyond.">
         <title>Ghulam Faruque Group - Global Innovation Leader</title>
         
         <!-- Fonts -->
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
         
         <!-- Tailwind CSS -->
         <script src="https://cdn.tailwindcss.com"></script>
@@ -25,7 +25,7 @@ export const globalConcept = (c: Context) => {
         <style>
             :root {
                 --gfg-green: #00c896;
-                --gfg-blue: #0066ff;
+                --gfg-blue: #003d7a;
                 --gfg-dark: #0a0e27;
                 --gfg-accent: #ff6b35;
                 --gfg-gray: #1a1f3a;
@@ -38,14 +38,15 @@ export const globalConcept = (c: Context) => {
             }
             
             body {
-                font-family: 'Poppins', sans-serif;
+                font-family: 'Inter', sans-serif;
                 background-color: var(--gfg-dark);
                 color: #ffffff;
                 overflow-x: hidden;
             }
             
             h1, h2, h3 {
-                font-family: 'Montserrat', sans-serif;
+                font-family: 'Space Grotesk', sans-serif;
+                font-weight: 700;
             }
             
             /* Dark mode scrollbar */
@@ -90,11 +91,6 @@ export const globalConcept = (c: Context) => {
                 100% { background-position: 0% 50%; }
             }
             
-            /* Parallax scrolling */
-            .parallax {
-                transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-            }
-            
             /* Card hover effects */
             .hover-card {
                 transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -104,16 +100,6 @@ export const globalConcept = (c: Context) => {
             .hover-card:hover {
                 transform: translateY(-10px) scale(1.02);
                 box-shadow: 0 20px 40px rgba(0, 198, 150, 0.3);
-            }
-            
-            /* Loading animation */
-            @keyframes pulse {
-                0%, 100% { opacity: 1; }
-                50% { opacity: 0.5; }
-            }
-            
-            .pulse {
-                animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
             }
             
             /* Network animation */
@@ -165,14 +151,6 @@ export const globalConcept = (c: Context) => {
                 left: 0;
             }
             
-            /* Interactive globe container */
-            #globe-container {
-                position: relative;
-                width: 100%;
-                height: 600px;
-                background: radial-gradient(circle at center, rgba(0, 102, 255, 0.1) 0%, transparent 70%);
-            }
-            
             /* Data card animations */
             .data-card {
                 opacity: 0;
@@ -191,15 +169,23 @@ export const globalConcept = (c: Context) => {
             .data-card:nth-child(2) { animation-delay: 0.2s; }
             .data-card:nth-child(3) { animation-delay: 0.3s; }
             .data-card:nth-child(4) { animation-delay: 0.4s; }
+            
+            @keyframes pulse {
+                0%, 100% { opacity: 1; }
+                50% { opacity: 0.5; }
+            }
+            
+            .pulse {
+                animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+            }
         </style>
     </head>
     <body>
         <!-- Futuristic Navigation -->
         <nav class="fixed w-full glass z-50 px-8 py-4">
             <div class="max-w-7xl mx-auto flex justify-between items-center">
-                <div class="flex items-center space-x-2">
-                    <div class="w-10 h-10 animated-gradient rounded-lg"></div>
-                    <span class="text-2xl font-bold">GFG</span>
+                <div class="flex items-center space-x-3">
+                    <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo.png" alt="GFG Logo" class="h-8 brightness-0 invert">
                 </div>
                 
                 <div class="hidden md:flex space-x-8">
@@ -228,10 +214,17 @@ export const globalConcept = (c: Context) => {
             <div class="absolute inset-0">
                 <div class="absolute inset-0 bg-gradient-to-b from-transparent via-blue-900/20 to-green-900/20"></div>
                 <canvas id="particles" class="absolute inset-0"></canvas>
+                <!-- Background image from GFG -->
+                <img src="https://gfg.com.pk/wp-content/uploads/2021/10/GPPL-MainBanner.png" 
+                     alt="GFG Operations" 
+                     class="absolute inset-0 w-full h-full object-cover opacity-20">
             </div>
             
             <!-- Hero Content -->
             <div class="relative z-10 text-center max-w-6xl mx-auto px-6">
+                <div class="mb-6">
+                    <span class="text-sm tracking-[0.3em] uppercase text-green-400">Ghulam Faruque Group</span>
+                </div>
                 <h1 class="text-6xl md:text-8xl font-black mb-6">
                     <span class="gradient-text">Innovating</span>
                     <br>
@@ -239,7 +232,7 @@ export const globalConcept = (c: Context) => {
                 </h1>
                 
                 <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
-                    A global conglomerate transforming industries through technology, sustainability, and human potential
+                    60 years of transforming industries through technology, sustainability, and human potential across Pakistan and beyond
                 </p>
                 
                 <div class="flex flex-col md:flex-row gap-4 justify-center mb-12">
@@ -254,20 +247,20 @@ export const globalConcept = (c: Context) => {
                 <!-- Live metrics ticker -->
                 <div class="glass rounded-lg p-4 inline-flex space-x-8">
                     <div class="text-center">
-                        <p class="text-2xl font-bold gradient-text">$1.2B+</p>
+                        <p class="text-2xl font-bold gradient-text">PKR 91.2M</p>
                         <p class="text-xs text-gray-400">Market Cap</p>
                     </div>
                     <div class="text-center">
-                        <p class="text-2xl font-bold gradient-text">15</p>
-                        <p class="text-xs text-gray-400">Countries</p>
+                        <p class="text-2xl font-bold gradient-text">6</p>
+                        <p class="text-xs text-gray-400">Companies</p>
                     </div>
                     <div class="text-center">
                         <p class="text-2xl font-bold gradient-text">10K+</p>
                         <p class="text-xs text-gray-400">Employees</p>
                     </div>
                     <div class="text-center">
-                        <p class="text-2xl font-bold text-green-500">↑ 12%</p>
-                        <p class="text-xs text-gray-400">YoY Growth</p>
+                        <p class="text-2xl font-bold text-green-500">A+</p>
+                        <p class="text-xs text-gray-400">Credit Rating</p>
                     </div>
                 </div>
             </div>
@@ -285,42 +278,42 @@ export const globalConcept = (c: Context) => {
             <div class="max-w-7xl mx-auto px-6">
                 <div class="text-center mb-16">
                     <h2 class="text-5xl font-bold mb-4">
-                        <span class="gradient-text">Global Network</span>
+                        <span class="gradient-text">Our Network</span>
                     </h2>
-                    <p class="text-xl text-gray-400">Connected across continents, united in purpose</p>
+                    <p class="text-xl text-gray-400">From Pakistan to the world - building connections that matter</p>
                 </div>
                 
                 <!-- Interactive Globe -->
-                <div id="globe-container" class="relative mb-16">
+                <div class="relative mb-16 h-96">
                     <!-- SVG Network Lines -->
-                    <svg class="absolute inset-0 w-full h-full" viewBox="0 0 1200 600">
-                        <path class="network-line" d="M200,300 Q600,200 1000,300" stroke="#00c896" stroke-width="2" fill="none" opacity="0.5"/>
-                        <path class="network-line" d="M300,400 Q600,300 900,400" stroke="#0066ff" stroke-width="2" fill="none" opacity="0.5" style="animation-delay: 0.5s"/>
-                        <path class="network-line" d="M400,200 Q600,350 800,200" stroke="#ff6b35" stroke-width="2" fill="none" opacity="0.5" style="animation-delay: 1s"/>
+                    <svg class="absolute inset-0 w-full h-full" viewBox="0 0 1200 400">
+                        <path class="network-line" d="M200,200 Q600,100 1000,200" stroke="#00c896" stroke-width="2" fill="none" opacity="0.5"/>
+                        <path class="network-line" d="M300,300 Q600,200 900,300" stroke="#003d7a" stroke-width="2" fill="none" opacity="0.5" style="animation-delay: 0.5s"/>
+                        <path class="network-line" d="M400,150 Q600,250 800,150" stroke="#ff6b35" stroke-width="2" fill="none" opacity="0.5" style="animation-delay: 1s"/>
                         
                         <!-- Connection points -->
-                        <circle cx="200" cy="300" r="5" fill="#00c896" class="pulse"/>
-                        <circle cx="1000" cy="300" r="5" fill="#00c896" class="pulse"/>
-                        <circle cx="600" cy="300" r="8" fill="#0066ff" class="pulse"/>
+                        <circle cx="600" cy="200" r="8" fill="#003d7a" class="pulse"/>
+                        <circle cx="200" cy="200" r="5" fill="#00c896" class="pulse"/>
+                        <circle cx="1000" cy="200" r="5" fill="#00c896" class="pulse"/>
                     </svg>
                     
                     <!-- Location Cards -->
-                    <div class="absolute top-20 left-10 glass p-4 rounded-lg float">
+                    <div class="absolute top-10 left-10 glass p-4 rounded-lg float">
                         <h4 class="font-bold text-green-400">Pakistan HQ</h4>
                         <p class="text-sm text-gray-400">Karachi</p>
-                        <p class="text-xs text-gray-500">10,000+ employees</p>
+                        <p class="text-xs text-gray-500">Modern Motors House</p>
                     </div>
                     
-                    <div class="absolute top-40 right-10 glass p-4 rounded-lg float" style="animation-delay: 0.5s">
-                        <h4 class="font-bold text-blue-400">Middle East</h4>
-                        <p class="text-sm text-gray-400">Dubai, UAE</p>
-                        <p class="text-xs text-gray-500">Regional Hub</p>
+                    <div class="absolute top-20 right-10 glass p-4 rounded-lg float" style="animation-delay: 0.5s">
+                        <h4 class="font-bold text-blue-400">Manufacturing</h4>
+                        <p class="text-sm text-gray-400">Nowshera, KPK</p>
+                        <p class="text-xs text-gray-500">Cement Plants</p>
                     </div>
                     
-                    <div class="absolute bottom-20 left-1/3 glass p-4 rounded-lg float" style="animation-delay: 1s">
-                        <h4 class="font-bold text-orange-400">Asia Pacific</h4>
-                        <p class="text-sm text-gray-400">Singapore</p>
-                        <p class="text-xs text-gray-500">Innovation Center</p>
+                    <div class="absolute bottom-10 left-1/3 glass p-4 rounded-lg float" style="animation-delay: 1s">
+                        <h4 class="font-bold text-orange-400">Agriculture</h4>
+                        <p class="text-sm text-gray-400">Mirpurkhas, Sindh</p>
+                        <p class="text-xs text-gray-500">Sugar Mills</p>
                     </div>
                 </div>
                 
@@ -328,16 +321,16 @@ export const globalConcept = (c: Context) => {
                 <div class="grid md:grid-cols-4 gap-6">
                     <div class="glass p-6 rounded-lg hover-card data-card">
                         <div class="w-12 h-12 animated-gradient rounded-lg mb-4"></div>
-                        <h3 class="text-3xl font-bold gradient-text mb-2">15</h3>
-                        <p class="text-gray-400">Countries</p>
-                        <p class="text-xs text-gray-500 mt-2">Expanding to 20 by 2025</p>
+                        <h3 class="text-3xl font-bold gradient-text mb-2">3</h3>
+                        <p class="text-gray-400">Production Sites</p>
+                        <p class="text-xs text-gray-500 mt-2">Strategic locations</p>
                     </div>
                     
                     <div class="glass p-6 rounded-lg hover-card data-card">
                         <div class="w-12 h-12 animated-gradient rounded-lg mb-4"></div>
-                        <h3 class="text-3xl font-bold gradient-text mb-2">50+</h3>
-                        <p class="text-gray-400">Partnerships</p>
-                        <p class="text-xs text-gray-500 mt-2">Global strategic alliances</p>
+                        <h3 class="text-3xl font-bold gradient-text mb-2">25K+</h3>
+                        <p class="text-gray-400">Farmers Supported</p>
+                        <p class="text-xs text-gray-500 mt-2">Agricultural partners</p>
                     </div>
                     
                     <div class="glass p-6 rounded-lg hover-card data-card">
@@ -349,9 +342,9 @@ export const globalConcept = (c: Context) => {
                     
                     <div class="glass p-6 rounded-lg hover-card data-card">
                         <div class="w-12 h-12 animated-gradient rounded-lg mb-4"></div>
-                        <h3 class="text-3xl font-bold gradient-text mb-2">100%</h3>
-                        <p class="text-gray-400">Digital</p>
-                        <p class="text-xs text-gray-500 mt-2">Fully integrated systems</p>
+                        <h3 class="text-3xl font-bold gradient-text mb-2">60+</h3>
+                        <p class="text-gray-400">Years</p>
+                        <p class="text-xs text-gray-500 mt-2">Of excellence</p>
                     </div>
                 </div>
             </div>
@@ -369,17 +362,17 @@ export const globalConcept = (c: Context) => {
                         </h2>
                         <p class="text-gray-400 mb-8">
                             Leveraging cutting-edge technology to revolutionize traditional industries. 
-                            Our R&D centers are developing tomorrow's solutions today.
+                            From state-of-the-art cement plants to modern packaging solutions.
                         </p>
                         
                         <div class="space-y-4 mb-8">
                             <div class="flex items-center space-x-4">
                                 <div class="w-12 h-12 rounded-lg bg-green-500 bg-opacity-20 flex items-center justify-center">
-                                    <i class="fas fa-robot text-green-500"></i>
+                                    <i class="fas fa-industry text-green-500"></i>
                                 </div>
                                 <div>
-                                    <h4 class="font-semibold">AI-Powered Operations</h4>
-                                    <p class="text-sm text-gray-500">Machine learning optimizing production</p>
+                                    <h4 class="font-semibold">Smart Manufacturing</h4>
+                                    <p class="text-sm text-gray-500">Line III with 13,000 TPD capacity</p>
                                 </div>
                             </div>
                             
@@ -389,38 +382,40 @@ export const globalConcept = (c: Context) => {
                                 </div>
                                 <div>
                                     <h4 class="font-semibold">Sustainable Energy</h4>
-                                    <p class="text-sm text-gray-500">100% renewable by 2030</p>
+                                    <p class="text-sm text-gray-500">Solar power integration</p>
                                 </div>
                             </div>
                             
                             <div class="flex items-center space-x-4">
                                 <div class="w-12 h-12 rounded-lg bg-orange-500 bg-opacity-20 flex items-center justify-center">
-                                    <i class="fas fa-link text-orange-500"></i>
+                                    <i class="fas fa-recycle text-orange-500"></i>
                                 </div>
                                 <div>
-                                    <h4 class="font-semibold">Blockchain Integration</h4>
-                                    <p class="text-sm text-gray-500">Transparent supply chain management</p>
+                                    <h4 class="font-semibold">Eco-Friendly Packaging</h4>
+                                    <p class="text-sm text-gray-500">Sustainable materials</p>
                                 </div>
                             </div>
                         </div>
                         
                         <button class="px-8 py-3 animated-gradient rounded-lg font-semibold">
-                            Explore Tech Stack <i class="fas fa-arrow-right ml-2"></i>
+                            Explore Our Technology <i class="fas fa-arrow-right ml-2"></i>
                         </button>
                     </div>
                     
                     <div class="relative">
-                        <!-- 3D Tech Visualization -->
-                        <div class="glass rounded-2xl p-8 glow">
-                            <canvas id="techChart" width="400" height="300"></canvas>
+                        <!-- Tech Image from GFG -->
+                        <div class="glass rounded-2xl p-2 glow overflow-hidden">
+                            <img src="https://gfg.com.pk/cccl/wp-content/uploads/2020/01/P5180535-min-1024x768.jpg" 
+                                 alt="Cherat Cement Plant" 
+                                 class="w-full rounded-lg">
                         </div>
                         
                         <!-- Floating tech badges -->
                         <div class="absolute -top-4 -right-4 glass px-4 py-2 rounded-lg">
-                            <span class="text-xs font-semibold gradient-text">IoT Enabled</span>
+                            <span class="text-xs font-semibold gradient-text">ISO Certified</span>
                         </div>
                         <div class="absolute -bottom-4 -left-4 glass px-4 py-2 rounded-lg">
-                            <span class="text-xs font-semibold gradient-text">Cloud Native</span>
+                            <span class="text-xs font-semibold gradient-text">Industry 4.0</span>
                         </div>
                     </div>
                 </div>
@@ -441,28 +436,70 @@ export const globalConcept = (c: Context) => {
                     <!-- Production Metrics -->
                     <div class="glass rounded-lg p-6">
                         <div class="flex justify-between items-center mb-4">
-                            <h3 class="font-semibold">Production Output</h3>
-                            <span class="text-xs text-green-500">↑ 8.3%</span>
+                            <h3 class="font-semibold">Cement Production</h3>
+                            <span class="text-xs text-green-500">↑ Active</span>
                         </div>
-                        <canvas id="productionChart" height="200"></canvas>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Daily Output</span>
+                                <span class="text-green-400">13,000 TPD</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Annual Capacity</span>
+                                <span class="text-green-400">4.2M Tons</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Efficiency</span>
+                                <span class="text-green-400">98.5%</span>
+                            </div>
+                        </div>
+                        <canvas id="productionChart" height="150" class="mt-4"></canvas>
                     </div>
                     
-                    <!-- Energy Consumption -->
+                    <!-- Packaging Output -->
                     <div class="glass rounded-lg p-6">
                         <div class="flex justify-between items-center mb-4">
-                            <h3 class="font-semibold">Energy Efficiency</h3>
-                            <span class="text-xs text-blue-500">Optimized</span>
+                            <h3 class="font-semibold">Packaging Lines</h3>
+                            <span class="text-xs text-blue-500">Running</span>
                         </div>
-                        <canvas id="energyChart" height="200"></canvas>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">PP Bags</span>
+                                <span class="text-blue-400">165M/Year</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Kraft Paper</span>
+                                <span class="text-blue-400">50M/Year</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Export Markets</span>
+                                <span class="text-blue-400">8 Countries</span>
+                            </div>
+                        </div>
+                        <canvas id="packagingChart" height="150" class="mt-4"></canvas>
                     </div>
                     
-                    <!-- Market Performance -->
+                    <!-- Sugar Production -->
                     <div class="glass rounded-lg p-6">
                         <div class="flex justify-between items-center mb-4">
-                            <h3 class="font-semibold">Stock Performance</h3>
-                            <span class="text-xs text-green-500">↑ 12.5%</span>
+                            <h3 class="font-semibold">Sugar Mills</h3>
+                            <span class="text-xs text-orange-500">Seasonal</span>
                         </div>
-                        <canvas id="stockChart" height="200"></canvas>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Crushing Capacity</span>
+                                <span class="text-orange-400">12,500 TCD</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Farmers</span>
+                                <span class="text-orange-400">25,000+</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-gray-400">Since</span>
+                                <span class="text-orange-400">1964</span>
+                            </div>
+                        </div>
+                        <canvas id="sugarChart" height="150" class="mt-4"></canvas>
                     </div>
                 </div>
                 
@@ -478,16 +515,16 @@ export const globalConcept = (c: Context) => {
                             <p class="text-sm text-gray-400">Tons/Year</p>
                         </div>
                         <div>
-                            <p class="text-3xl font-bold gradient-text">-23%</p>
-                            <p class="text-sm text-gray-400">Carbon Footprint</p>
-                        </div>
-                        <div>
                             <p class="text-3xl font-bold gradient-text">A+</p>
-                            <p class="text-sm text-gray-400">ESG Rating</p>
+                            <p class="text-sm text-gray-400">PACRA Rating</p>
                         </div>
                         <div>
-                            <p class="text-3xl font-bold gradient-text">92</p>
-                            <p class="text-sm text-gray-400">NPS Score</p>
+                            <p class="text-3xl font-bold gradient-text">3</p>
+                            <p class="text-sm text-gray-400">PSX Listed</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-bold gradient-text">ISO</p>
+                            <p class="text-sm text-gray-400">Certified</p>
                         </div>
                     </div>
                 </div>
@@ -501,16 +538,17 @@ export const globalConcept = (c: Context) => {
                     <h2 class="text-5xl font-bold mb-4">
                         <span class="gradient-text">Our Ventures</span>
                     </h2>
-                    <p class="text-xl text-gray-400">Diverse portfolio, unified vision</p>
+                    <p class="text-xl text-gray-400">Six companies, one vision of excellence</p>
                 </div>
                 
-                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                     <!-- Cherat Cement -->
                     <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32 animated-gradient opacity-80"></div>
+                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-2.jpg') center/cover;"></div>
                         <div class="p-6">
+                            <img src="https://gfg.com.pk/cccl/wp-content/uploads/2019/11/logo.png" alt="Cherat Cement" class="h-8 mb-3 brightness-0 invert">
                             <h3 class="text-xl font-bold mb-2">Cherat Cement</h3>
-                            <p class="text-sm text-gray-400 mb-4">Smart manufacturing with AI-driven quality control</p>
+                            <p class="text-sm text-gray-400 mb-4">Smart manufacturing with 3 production lines</p>
                             <div class="flex justify-between items-center">
                                 <span class="text-xs glass px-3 py-1 rounded-full">Manufacturing</span>
                                 <i class="fas fa-arrow-right text-green-500 group-hover:translate-x-2 transition"></i>
@@ -520,10 +558,11 @@ export const globalConcept = (c: Context) => {
                     
                     <!-- Cherat Packaging -->
                     <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32 bg-gradient-to-br from-blue-600 to-blue-800 opacity-80"></div>
+                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg') center/cover;"></div>
                         <div class="p-6">
+                            <img src="https://gfg.com.pk/cpl/wp-content/uploads/2019/09/CPL-Logo-Small.png" alt="Cherat Packaging" class="h-8 mb-3 brightness-0 invert">
                             <h3 class="text-xl font-bold mb-2">Cherat Packaging</h3>
-                            <p class="text-sm text-gray-400 mb-4">Sustainable packaging solutions for global markets</p>
+                            <p class="text-sm text-gray-400 mb-4">Sustainable packaging solutions worldwide</p>
                             <div class="flex justify-between items-center">
                                 <span class="text-xs glass px-3 py-1 rounded-full">Packaging</span>
                                 <i class="fas fa-arrow-right text-blue-500 group-hover:translate-x-2 transition"></i>
@@ -533,10 +572,11 @@ export const globalConcept = (c: Context) => {
                     
                     <!-- Mirpurkhas Sugar -->
                     <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32 bg-gradient-to-br from-amber-600 to-amber-800 opacity-80"></div>
+                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-3.jpg') center/cover;"></div>
                         <div class="p-6">
+                            <img src="https://gfg.com.pk/msm/wp-content/uploads/2019/09/MirpurkhasSugarMillsLimited-Small.png" alt="MSM" class="h-8 mb-3 brightness-0 invert">
                             <h3 class="text-xl font-bold mb-2">Mirpurkhas Sugar</h3>
-                            <p class="text-sm text-gray-400 mb-4">Precision agriculture and bioengineering excellence</p>
+                            <p class="text-sm text-gray-400 mb-4">Agricultural excellence since 1964</p>
                             <div class="flex justify-between items-center">
                                 <span class="text-xs glass px-3 py-1 rounded-full">Agriculture</span>
                                 <i class="fas fa-arrow-right text-amber-500 group-hover:translate-x-2 transition"></i>
@@ -546,13 +586,39 @@ export const globalConcept = (c: Context) => {
                     
                     <!-- Greaves Pakistan -->
                     <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32 bg-gradient-to-br from-purple-600 to-purple-800 opacity-80"></div>
+                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2021/10/GPPL-MainBanner.png') center/cover;"></div>
                         <div class="p-6">
                             <h3 class="text-xl font-bold mb-2">Greaves Pakistan</h3>
-                            <p class="text-sm text-gray-400 mb-4">Next-gen engineering and infrastructure solutions</p>
+                            <p class="text-sm text-gray-400 mb-4">Engineering solutions for infrastructure</p>
                             <div class="flex justify-between items-center">
                                 <span class="text-xs glass px-3 py-1 rounded-full">Engineering</span>
                                 <i class="fas fa-arrow-right text-purple-500 group-hover:translate-x-2 transition"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Greaves Airconditioning -->
+                    <div class="glass rounded-lg overflow-hidden hover-card group">
+                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2024/03/GAC-website-Title-Page.jpg') center/cover;"></div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Greaves AC</h3>
+                            <p class="text-sm text-gray-400 mb-4">York HVAC solutions nationwide</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs glass px-3 py-1 rounded-full">HVAC</span>
+                                <i class="fas fa-arrow-right text-cyan-500 group-hover:translate-x-2 transition"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- UniCol -->
+                    <div class="glass rounded-lg overflow-hidden hover-card group">
+                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-1.jpg') center/cover;"></div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">UniCol Limited</h3>
+                            <p class="text-sm text-gray-400 mb-4">Chemical solutions for industries</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs glass px-3 py-1 rounded-full">Chemicals</span>
+                                <i class="fas fa-arrow-right text-pink-500 group-hover:translate-x-2 transition"></i>
                             </div>
                         </div>
                     </div>
@@ -568,15 +634,15 @@ export const globalConcept = (c: Context) => {
                         <span class="gradient-text">Vision 2030</span>
                     </h2>
                     <p class="text-xl text-gray-300 mb-12 max-w-3xl mx-auto">
-                        Transforming industries through innovation, sustainability, and human potential. 
-                        Join us in building a better tomorrow.
+                        Building on 60 years of excellence, we're transforming industries through innovation, 
+                        sustainability, and unwavering commitment to Pakistan's growth.
                     </p>
                     
                     <div class="grid md:grid-cols-3 gap-8 mb-12">
                         <div>
                             <div class="text-4xl mb-4">🌍</div>
-                            <h3 class="text-xl font-semibold mb-2">Carbon Neutral</h3>
-                            <p class="text-sm text-gray-400">100% renewable energy by 2030</p>
+                            <h3 class="text-xl font-semibold mb-2">Sustainable Future</h3>
+                            <p class="text-sm text-gray-400">Green energy and eco-friendly production</p>
                         </div>
                         <div>
                             <div class="text-4xl mb-4">🚀</div>
@@ -585,14 +651,14 @@ export const globalConcept = (c: Context) => {
                         </div>
                         <div>
                             <div class="text-4xl mb-4">🤝</div>
-                            <h3 class="text-xl font-semibold mb-2">Global Impact</h3>
-                            <p class="text-sm text-gray-400">25 countries, 1 vision</p>
+                            <h3 class="text-xl font-semibold mb-2">Community Impact</h3>
+                            <p class="text-sm text-gray-400">Supporting 50,000+ livelihoods</p>
                         </div>
                     </div>
                     
                     <div class="flex flex-col md:flex-row gap-4 justify-center">
                         <button class="px-8 py-4 animated-gradient rounded-lg font-semibold hover:shadow-lg transition">
-                            Download Vision 2030 Report
+                            Download Annual Report 2024
                         </button>
                         <button class="px-8 py-4 glass rounded-lg font-semibold hover:bg-white hover:bg-opacity-10 transition">
                             Partner With Us
@@ -607,15 +673,12 @@ export const globalConcept = (c: Context) => {
             <div class="max-w-7xl mx-auto px-6">
                 <div class="grid md:grid-cols-4 gap-8 mb-8">
                     <div>
-                        <div class="flex items-center space-x-2 mb-4">
-                            <div class="w-8 h-8 animated-gradient rounded"></div>
-                            <span class="text-xl font-bold">GFG</span>
-                        </div>
+                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo.png" alt="GFG Logo" class="h-8 mb-4 brightness-0 invert">
                         <p class="text-sm text-gray-400">
-                            Innovating tomorrow, today.
+                            Building Pakistan's future since 1964.
                         </p>
                         <div class="flex space-x-4 mt-4">
-                            <a href="#" class="text-gray-400 hover:text-white transition">
+                            <a href="https://www.linkedin.com/company/ghulamfaruquegroup" target="_blank" class="text-gray-400 hover:text-white transition">
                                 <i class="fab fa-linkedin"></i>
                             </a>
                             <a href="#" class="text-gray-400 hover:text-white transition">
@@ -630,7 +693,7 @@ export const globalConcept = (c: Context) => {
                     <div>
                         <h4 class="font-semibold mb-4">Quick Links</h4>
                         <ul class="space-y-2 text-sm text-gray-400">
-                            <li><a href="#" class="hover:text-white transition">About</a></li>
+                            <li><a href="https://gfg.com.pk" target="_blank" class="hover:text-white transition">About</a></li>
                             <li><a href="#" class="hover:text-white transition">Careers</a></li>
                             <li><a href="#" class="hover:text-white transition">Investors</a></li>
                             <li><a href="#" class="hover:text-white transition">Sustainability</a></li>
@@ -638,31 +701,27 @@ export const globalConcept = (c: Context) => {
                     </div>
                     
                     <div>
-                        <h4 class="font-semibold mb-4">Resources</h4>
+                        <h4 class="font-semibold mb-4">Our Companies</h4>
                         <ul class="space-y-2 text-sm text-gray-400">
-                            <li><a href="#" class="hover:text-white transition">Annual Report</a></li>
-                            <li><a href="#" class="hover:text-white transition">Press Releases</a></li>
-                            <li><a href="#" class="hover:text-white transition">Innovation Lab</a></li>
-                            <li><a href="#" class="hover:text-white transition">Partners</a></li>
+                            <li><a href="https://gfg.com.pk/cccl/" target="_blank" class="hover:text-white transition">Cherat Cement</a></li>
+                            <li><a href="https://gfg.com.pk/cpl/" target="_blank" class="hover:text-white transition">Cherat Packaging</a></li>
+                            <li><a href="https://gfg.com.pk/msm/" target="_blank" class="hover:text-white transition">Mirpurkhas Sugar</a></li>
+                            <li><a href="https://gfg.com.pk/gac/" target="_blank" class="hover:text-white transition">Greaves AC</a></li>
                         </ul>
                     </div>
                     
                     <div>
-                        <h4 class="font-semibold mb-4">Connect</h4>
+                        <h4 class="font-semibold mb-4">Contact</h4>
                         <p class="text-sm text-gray-400 mb-4">
-                            Subscribe to our newsletter for updates
+                            Modern Motors House<br>
+                            Beaumont Road, Karachi<br>
+                            +92 21 3568 3566
                         </p>
-                        <div class="flex">
-                            <input type="email" placeholder="Email" class="bg-gray-800 px-4 py-2 rounded-l-lg flex-1 text-sm">
-                            <button class="px-4 py-2 animated-gradient rounded-r-lg">
-                                <i class="fas fa-arrow-right"></i>
-                            </button>
-                        </div>
                     </div>
                 </div>
                 
                 <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
-                    <p>&copy; 2024 Ghulam Faruque Group. All rights reserved. | Privacy | Terms | Cookie Policy</p>
+                    <p>&copy; 2024 Ghulam Faruque Group. All rights reserved. | Privacy | Terms | Compliance</p>
                 </div>
             </div>
         </footer>
@@ -676,7 +735,7 @@ export const globalConcept = (c: Context) => {
                 canvas.height = window.innerHeight;
                 
                 const particles = [];
-                for (let i = 0; i < 100; i++) {
+                for (let i = 0; i < 50; i++) {
                     particles.push({
                         x: Math.random() * canvas.width,
                         y: Math.random() * canvas.height,
@@ -707,7 +766,7 @@ export const globalConcept = (c: Context) => {
                 animate();
             }
             
-            // Initialize charts
+            // Initialize charts with GFG data
             const chartConfig = {
                 responsive: true,
                 maintainAspectRatio: false,
@@ -736,36 +795,6 @@ export const globalConcept = (c: Context) => {
                 }
             };
             
-            // Tech Chart
-            const techCtx = document.getElementById('techChart');
-            if (techCtx) {
-                new Chart(techCtx, {
-                    type: 'radar',
-                    data: {
-                        labels: ['AI/ML', 'IoT', 'Blockchain', 'Cloud', 'Robotics', 'Big Data'],
-                        datasets: [{
-                            data: [95, 88, 75, 92, 80, 90],
-                            backgroundColor: 'rgba(0, 198, 150, 0.2)',
-                            borderColor: '#00c896',
-                            borderWidth: 2
-                        }]
-                    },
-                    options: {
-                        ...chartConfig,
-                        scales: {
-                            r: {
-                                grid: {
-                                    color: 'rgba(255, 255, 255, 0.1)'
-                                },
-                                ticks: {
-                                    display: false
-                                }
-                            }
-                        }
-                    }
-                });
-            }
-            
             // Production Chart
             const prodCtx = document.getElementById('productionChart');
             if (prodCtx) {
@@ -774,7 +803,7 @@ export const globalConcept = (c: Context) => {
                     data: {
                         labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
                         datasets: [{
-                            data: [65, 68, 70, 74, 78, 82],
+                            data: [350, 365, 370, 380, 390, 395],
                             borderColor: '#00c896',
                             backgroundColor: 'rgba(0, 198, 150, 0.1)',
                             tension: 0.4
@@ -784,16 +813,32 @@ export const globalConcept = (c: Context) => {
                 });
             }
             
-            // Energy Chart
-            const energyCtx = document.getElementById('energyChart');
-            if (energyCtx) {
-                new Chart(energyCtx, {
+            // Packaging Chart
+            const packCtx = document.getElementById('packagingChart');
+            if (packCtx) {
+                new Chart(packCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Q1', 'Q2', 'Q3', 'Q4'],
+                        datasets: [{
+                            data: [40, 42, 41, 42],
+                            backgroundColor: 'rgba(0, 61, 122, 0.8)'
+                        }]
+                    },
+                    options: chartConfig
+                });
+            }
+            
+            // Sugar Chart
+            const sugarCtx = document.getElementById('sugarChart');
+            if (sugarCtx) {
+                new Chart(sugarCtx, {
                     type: 'doughnut',
                     data: {
-                        labels: ['Renewable', 'Traditional'],
+                        labels: ['Production', 'Capacity'],
                         datasets: [{
                             data: [75, 25],
-                            backgroundColor: ['#0066ff', 'rgba(255, 255, 255, 0.1)'],
+                            backgroundColor: ['#ff6b35', 'rgba(255, 255, 255, 0.1)'],
                             borderWidth: 0
                         }]
                     },
@@ -801,22 +846,6 @@ export const globalConcept = (c: Context) => {
                         ...chartConfig,
                         cutout: '70%'
                     }
-                });
-            }
-            
-            // Stock Chart
-            const stockCtx = document.getElementById('stockChart');
-            if (stockCtx) {
-                new Chart(stockCtx, {
-                    type: 'bar',
-                    data: {
-                        labels: ['Q1', 'Q2', 'Q3', 'Q4'],
-                        datasets: [{
-                            data: [120, 135, 142, 158],
-                            backgroundColor: 'rgba(255, 107, 53, 0.8)'
-                        }]
-                    },
-                    options: chartConfig
                 });
             }
             
@@ -831,16 +860,6 @@ export const globalConcept = (c: Context) => {
                             block: 'start'
                         });
                     }
-                });
-            });
-            
-            // Parallax scrolling
-            window.addEventListener('scroll', () => {
-                const scrolled = window.pageYOffset;
-                const parallax = document.querySelectorAll('.parallax');
-                parallax.forEach(element => {
-                    const speed = element.dataset.speed || 0.5;
-                    element.style.transform = \`translateY(\${scrolled * speed}px)\`;
                 });
             });
         </script>

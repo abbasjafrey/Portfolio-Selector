@@ -11,7 +11,7 @@ export const establishedConcept = (c: Context) => {
         <title>Ghulam Faruque Group - A Legacy of Excellence</title>
         
         <!-- Fonts -->
-        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
         
         <!-- Tailwind CSS -->
         <script src="https://cdn.tailwindcss.com"></script>
@@ -21,25 +21,26 @@ export const establishedConcept = (c: Context) => {
         
         <style>
             :root {
-                --gfg-green: #1a4d2e;
-                --gfg-blue: #1e3a5f;
-                --gfg-gray: #f5f5f0;
-                --gfg-dark: #0f1419;
-                --gfg-gold: #c9a961;
+                --gfg-green: #004d26;
+                --gfg-blue: #003d7a;
+                --gfg-gray: #f8f8f8;
+                --gfg-dark: #1a1a1a;
+                --gfg-gold: #b8860b;
             }
             
             body {
-                font-family: 'Open Sans', sans-serif;
+                font-family: 'Source Sans Pro', sans-serif;
                 background-color: var(--gfg-gray);
                 color: var(--gfg-dark);
             }
             
             h1, h2, h3 {
-                font-family: 'Playfair Display', serif;
+                font-family: 'Merriweather', serif;
+                font-weight: 700;
             }
             
             .hero-overlay {
-                background: linear-gradient(180deg, rgba(15,20,25,0.4) 0%, rgba(26,77,46,0.8) 100%);
+                background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,77,38,0.8) 100%);
             }
             
             .timeline-line {
@@ -95,9 +96,8 @@ export const establishedConcept = (c: Context) => {
                 animation: fadeInUp 0.8s ease-out;
             }
             
-            /* Sepia filter for heritage feel */
             .heritage-image {
-                filter: sepia(0.3) contrast(1.1);
+                filter: sepia(0.2) contrast(1.1);
             }
         </style>
     </head>
@@ -107,53 +107,55 @@ export const establishedConcept = (c: Context) => {
             <div class="max-w-7xl mx-auto px-6">
                 <div class="flex justify-between items-center h-20">
                     <div class="flex items-center">
-                        <div class="text-2xl font-bold" style="color: var(--gfg-green);">
-                            <span style="font-family: 'Playfair Display', serif;">GFG</span>
-                        </div>
+                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo.png" alt="GFG Logo" class="h-10">
                     </div>
                     <div class="hidden md:flex space-x-8">
-                        <a href="#heritage" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Heritage</a>
-                        <a href="#companies" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Companies</a>
+                        <a href="#heritage" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Our Heritage</a>
+                        <a href="#companies" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Our Companies</a>
                         <a href="#leadership" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Leadership</a>
                         <a href="#financials" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Financials</a>
                         <a href="#sustainability" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Sustainability</a>
-                        <a href="#investors" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Investors</a>
+                        <a href="#contact" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Contact</a>
                     </div>
                     <div class="flex items-center space-x-4">
                         <button class="text-gray-700 hover:text-gray-900">
                             <i class="fas fa-search"></i>
                         </button>
                         <button class="bg-gradient-to-r from-green-800 to-blue-900 text-white px-6 py-2 rounded hover:opacity-90 transition">
-                            Contact
+                            Investor Relations
                         </button>
                     </div>
                 </div>
             </div>
         </nav>
         
-        <!-- Hero Section -->
+        <!-- Hero Section with GFG Headquarters Image -->
         <section class="relative h-screen flex items-center justify-center overflow-hidden">
             <div class="absolute inset-0 z-0">
-                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&h=1080&fit=crop" 
-                     alt="Modern Motors House" 
-                     class="w-full h-full object-cover heritage-image">
+                <img src="https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg" 
+                     alt="Ghulam Faruque Group Operations" 
+                     class="w-full h-full object-cover">
                 <div class="hero-overlay absolute inset-0"></div>
             </div>
             
             <div class="relative z-10 text-center text-white max-w-5xl mx-auto px-6 fade-in-up">
-                <h1 class="text-6xl md:text-7xl font-bold mb-6" style="font-weight: 900;">
-                    Building Tomorrow's Pakistan
+                <h1 class="text-5xl md:text-7xl font-bold mb-6" style="font-weight: 900;">
+                    Building Pakistan's Future
                 </h1>
                 <div class="w-24 h-1 mx-auto mb-6" style="background-color: var(--gfg-gold);"></div>
                 <p class="text-xl md:text-2xl mb-8 font-light">
-                    Since 1964, a legacy of innovation, trust, and excellence
+                    A Legacy of Excellence Since 1964
+                </p>
+                <p class="text-lg mb-8 max-w-3xl mx-auto">
+                    The Ghulam Faruque Group stands as a pillar of Pakistan's industrial landscape, 
+                    driving growth through innovation, sustainability, and unwavering commitment to quality.
                 </p>
                 <div class="flex flex-col md:flex-row gap-4 justify-center">
                     <a href="#heritage" class="bg-white text-gray-900 px-8 py-4 rounded hover:bg-gray-100 transition font-semibold">
                         Explore Our Heritage
                     </a>
                     <a href="#financials" class="border-2 border-white text-white px-8 py-4 rounded hover:bg-white hover:text-gray-900 transition font-semibold">
-                        View Annual Report
+                        View Annual Report 2024
                     </a>
                 </div>
             </div>
@@ -173,7 +175,7 @@ export const establishedConcept = (c: Context) => {
                         <p class="text-gray-600 text-sm uppercase tracking-wide">Years of Excellence</p>
                     </div>
                     <div class="text-center">
-                        <p class="text-3xl font-bold" style="color: var(--gfg-green);">PKR 1.2B</p>
+                        <p class="text-3xl font-bold" style="color: var(--gfg-green);">PKR 91.2M</p>
                         <p class="text-gray-600 text-sm uppercase tracking-wide">Annual Revenue</p>
                     </div>
                     <div class="text-center">
@@ -181,92 +183,49 @@ export const establishedConcept = (c: Context) => {
                         <p class="text-gray-600 text-sm uppercase tracking-wide">Employees</p>
                     </div>
                     <div class="text-center">
-                        <p class="text-3xl font-bold" style="color: var(--gfg-green);">15</p>
-                        <p class="text-gray-600 text-sm uppercase tracking-wide">Countries Served</p>
+                        <p class="text-3xl font-bold" style="color: var(--gfg-green);">6</p>
+                        <p class="text-gray-600 text-sm uppercase tracking-wide">Major Companies</p>
                     </div>
                 </div>
             </div>
         </section>
         
-        <!-- Heritage Timeline -->
+        <!-- Our Founder Section -->
         <section id="heritage" class="py-20">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="text-center mb-16">
-                    <h2 class="text-5xl font-bold mb-4" style="color: var(--gfg-dark);">Our Heritage</h2>
+                    <h2 class="text-5xl font-bold mb-4" style="color: var(--gfg-dark);">Our Founder's Vision</h2>
                     <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                        A journey of visionary leadership and unwavering commitment to Pakistan's industrial growth
+                        The foundation of an industrial empire built on excellence and integrity
                     </p>
                 </div>
                 
-                <div class="relative">
-                    <!-- Timeline Line -->
-                    <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 timeline-line"></div>
-                    
-                    <!-- Timeline Items -->
-                    <div class="space-y-16">
-                        <!-- 1964 -->
-                        <div class="flex items-center">
-                            <div class="w-1/2 pr-8 text-right">
-                                <h3 class="text-2xl font-bold mb-2">Foundation</h3>
-                                <p class="text-gray-600">Ghulam Faruque Khan establishes the group with a vision to contribute to Pakistan's industrial development</p>
-                            </div>
-                            <div class="w-12 h-12 rounded-full border-4 border-white shadow-lg flex items-center justify-center z-10" style="background-color: var(--gfg-gold);">
-                                <span class="text-white font-bold text-xs">1964</span>
-                            </div>
-                            <div class="w-1/2 pl-8">
-                                <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=400&h=250&fit=crop" 
-                                     alt="Foundation" 
-                                     class="rounded-lg shadow-lg heritage-image">
-                            </div>
-                        </div>
-                        
-                        <!-- 1985 -->
-                        <div class="flex items-center">
-                            <div class="w-1/2 pr-8 text-right">
-                                <img src="https://images.unsplash.com/photo-1581094271901-8022df4466f9?w=400&h=250&fit=crop" 
-                                     alt="Expansion" 
-                                     class="rounded-lg shadow-lg heritage-image ml-auto">
-                            </div>
-                            <div class="w-12 h-12 rounded-full border-4 border-white shadow-lg flex items-center justify-center z-10" style="background-color: var(--gfg-green);">
-                                <span class="text-white font-bold text-xs">1985</span>
-                            </div>
-                            <div class="w-1/2 pl-8">
-                                <h3 class="text-2xl font-bold mb-2">Expansion</h3>
-                                <p class="text-gray-600">Cherat Cement Company becomes Pakistan's leading cement manufacturer</p>
-                            </div>
-                        </div>
-                        
-                        <!-- 2000 -->
-                        <div class="flex items-center">
-                            <div class="w-1/2 pr-8 text-right">
-                                <h3 class="text-2xl font-bold mb-2">Diversification</h3>
-                                <p class="text-gray-600">Entry into packaging and sugar industries, establishing market leadership</p>
-                            </div>
-                            <div class="w-12 h-12 rounded-full border-4 border-white shadow-lg flex items-center justify-center z-10" style="background-color: var(--gfg-blue);">
-                                <span class="text-white font-bold text-xs">2000</span>
-                            </div>
-                            <div class="w-1/2 pl-8">
-                                <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=400&h=250&fit=crop" 
-                                     alt="Diversification" 
-                                     class="rounded-lg shadow-lg heritage-image">
-                            </div>
-                        </div>
-                        
-                        <!-- Today -->
-                        <div class="flex items-center">
-                            <div class="w-1/2 pr-8 text-right">
-                                <img src="https://images.unsplash.com/photo-1664906225771-ad3c3c585c4a?w=400&h=250&fit=crop" 
-                                     alt="Today" 
-                                     class="rounded-lg shadow-lg heritage-image ml-auto">
-                            </div>
-                            <div class="w-12 h-12 rounded-full border-4 border-white shadow-lg flex items-center justify-center z-10" style="background-color: var(--gfg-gold);">
-                                <span class="text-white font-bold text-xs">Today</span>
-                            </div>
-                            <div class="w-1/2 pl-8">
-                                <h3 class="text-2xl font-bold mb-2">Global Leadership</h3>
-                                <p class="text-gray-600">A conglomerate of excellence serving 15 countries with sustainable solutions</p>
-                            </div>
-                        </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/ceo.jpg" 
+                             alt="Ghulam Faruque Khan - Founder" 
+                             class="w-full rounded-lg shadow-xl">
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold mb-4">Ghulam Faruque Khan</h3>
+                        <p class="text-lg text-gray-600 mb-4">Khan Bahadur O.B.E., C.I.E., Order of Civil Merit (Spain), H.P.K.</p>
+                        <p class="text-gray-600 mb-4">
+                            <strong>1899 - 1992</strong>
+                        </p>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            The late Ghulam Faruque was a prominent and respected name in the industrial and financial sectors 
+                            of Pakistan who as the Chairman of the Pakistan Industrial Development Corporation has often been 
+                            credited with spearheading Pakistan's industrial revolution.
+                        </p>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            He founded the Group and oversaw its successful growth and development on the basis of the values 
+                            he espoused. Ghulam Faruque was passionate about the development of Pakistan, most especially through 
+                            the avenues of business and trade and was a firm believer in the need to develop robust institutions 
+                            that would serve the nation and its people.
+                        </p>
+                        <blockquote class="border-l-4 border-green-700 pl-6 italic text-gray-700">
+                            "Build institutions that serve the nation and its people with excellence and integrity."
+                        </blockquote>
                     </div>
                 </div>
             </div>
@@ -285,27 +244,29 @@ export const establishedConcept = (c: Context) => {
                 <div class="grid md:grid-cols-2 gap-8">
                     <!-- Cherat Cement -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48 bg-gradient-to-br from-green-800 to-green-600"></div>
+                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-2.jpg') center/cover;"></div>
                         <div class="p-8">
-                            <h3 class="text-2xl font-bold mb-3">Cherat Cement Company</h3>
+                            <img src="https://gfg.com.pk/cccl/wp-content/uploads/2019/11/logo.png" alt="Cherat Cement Logo" class="h-12 mb-4">
+                            <h3 class="text-2xl font-bold mb-3">Cherat Cement Company Limited</h3>
                             <p class="text-gray-600 mb-4">
-                                Pakistan's premier cement manufacturer with state-of-the-art production facilities and sustainable practices.
+                                Pakistan's premier cement manufacturer with state-of-the-art production facilities. 
+                                Recognized for quality and sustainable manufacturing practices.
                             </p>
                             <div class="flex justify-between items-center mb-4">
                                 <div>
                                     <p class="text-sm text-gray-500">Established</p>
-                                    <p class="font-bold">1985</p>
+                                    <p class="font-bold">1981</p>
                                 </div>
                                 <div>
                                     <p class="text-sm text-gray-500">Capacity</p>
                                     <p class="font-bold">4.2M Tons/Year</p>
                                 </div>
                                 <div>
-                                    <p class="text-sm text-gray-500">Market Share</p>
-                                    <p class="font-bold">12%</p>
+                                    <p class="text-sm text-gray-500">Plants</p>
+                                    <p class="font-bold">3 Lines</p>
                                 </div>
                             </div>
-                            <a href="#" class="text-green-700 font-semibold hover:text-green-800 transition">
+                            <a href="https://gfg.com.pk/cccl/" target="_blank" class="text-green-700 font-semibold hover:text-green-800 transition">
                                 Learn More <i class="fas fa-arrow-right ml-2"></i>
                             </a>
                         </div>
@@ -313,11 +274,13 @@ export const establishedConcept = (c: Context) => {
                     
                     <!-- Cherat Packaging -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48 bg-gradient-to-br from-blue-800 to-blue-600"></div>
+                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg') center/cover;"></div>
                         <div class="p-8">
+                            <img src="https://gfg.com.pk/cpl/wp-content/uploads/2019/09/CPL-Logo-Small.png" alt="Cherat Packaging Logo" class="h-12 mb-4">
                             <h3 class="text-2xl font-bold mb-3">Cherat Packaging Limited</h3>
                             <p class="text-gray-600 mb-4">
-                                Leading manufacturer of PP and kraft paper bags, serving domestic and international markets.
+                                Leading manufacturer of Polypropylene and Kraft Paper bags, serving domestic and international markets 
+                                with sustainable packaging solutions.
                             </p>
                             <div class="flex justify-between items-center mb-4">
                                 <div>
@@ -329,11 +292,11 @@ export const establishedConcept = (c: Context) => {
                                     <p class="font-bold">165M Bags/Year</p>
                                 </div>
                                 <div>
-                                    <p class="text-sm text-gray-500">Export Markets</p>
-                                    <p class="font-bold">8 Countries</p>
+                                    <p class="text-sm text-gray-500">Divisions</p>
+                                    <p class="font-bold">3</p>
                                 </div>
                             </div>
-                            <a href="#" class="text-blue-700 font-semibold hover:text-blue-800 transition">
+                            <a href="https://gfg.com.pk/cpl/" target="_blank" class="text-blue-700 font-semibold hover:text-blue-800 transition">
                                 Learn More <i class="fas fa-arrow-right ml-2"></i>
                             </a>
                         </div>
@@ -341,11 +304,13 @@ export const establishedConcept = (c: Context) => {
                     
                     <!-- Mirpurkhas Sugar Mills -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48 bg-gradient-to-br from-amber-700 to-amber-500"></div>
+                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-3.jpg') center/cover;"></div>
                         <div class="p-8">
+                            <img src="https://gfg.com.pk/msm/wp-content/uploads/2019/09/MirpurkhasSugarMillsLimited-Small.png" alt="MSM Logo" class="h-12 mb-4">
                             <h3 class="text-2xl font-bold mb-3">Mirpurkhas Sugar Mills Limited</h3>
                             <p class="text-gray-600 mb-4">
-                                Premier sugar manufacturing facility contributing to Pakistan's agricultural economy.
+                                One of Pakistan's first industrial ventures, contributing to the agricultural economy 
+                                and supporting thousands of farmers.
                             </p>
                             <div class="flex justify-between items-center mb-4">
                                 <div>
@@ -357,11 +322,11 @@ export const establishedConcept = (c: Context) => {
                                     <p class="font-bold">12,500 TCD</p>
                                 </div>
                                 <div>
-                                    <p class="text-sm text-gray-500">Farmers Supported</p>
+                                    <p class="text-sm text-gray-500">Farmers</p>
                                     <p class="font-bold">25,000+</p>
                                 </div>
                             </div>
-                            <a href="#" class="text-amber-700 font-semibold hover:text-amber-800 transition">
+                            <a href="https://gfg.com.pk/msm/" target="_blank" class="text-amber-700 font-semibold hover:text-amber-800 transition">
                                 Learn More <i class="fas fa-arrow-right ml-2"></i>
                             </a>
                         </div>
@@ -369,27 +334,85 @@ export const establishedConcept = (c: Context) => {
                     
                     <!-- Greaves Pakistan -->
                     <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
-                        <div class="h-48 bg-gradient-to-br from-gray-800 to-gray-600"></div>
+                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2021/10/GPPL-MainBanner.png') center/cover;"></div>
                         <div class="p-8">
-                            <h3 class="text-2xl font-bold mb-3">Greaves Pakistan Private Limited</h3>
+                            <h3 class="text-2xl font-bold mb-3">Greaves Pakistan (Pvt.) Limited</h3>
                             <p class="text-gray-600 mb-4">
-                                Engineering excellence providing innovative solutions for industrial and infrastructure sectors.
+                                Engineering excellence providing innovative solutions for industrial and infrastructure sectors 
+                                across Pakistan.
                             </p>
                             <div class="flex justify-between items-center mb-4">
                                 <div>
                                     <p class="text-sm text-gray-500">Established</p>
-                                    <p class="font-bold">1979</p>
+                                    <p class="font-bold">1859</p>
                                 </div>
                                 <div>
                                     <p class="text-sm text-gray-500">Projects</p>
                                     <p class="font-bold">500+</p>
                                 </div>
                                 <div>
-                                    <p class="text-sm text-gray-500">Industries Served</p>
+                                    <p class="text-sm text-gray-500">Industries</p>
                                     <p class="font-bold">15+</p>
                                 </div>
                             </div>
                             <a href="#" class="text-gray-700 font-semibold hover:text-gray-800 transition">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Greaves Airconditioning -->
+                    <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
+                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2024/03/GAC-website-Title-Page.jpg') center/cover;"></div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold mb-3">Greaves Airconditioning (Pvt.) Limited</h3>
+                            <p class="text-gray-600 mb-4">
+                                Exclusive distributors of York air conditioning systems, providing HVAC solutions 
+                                for commercial and industrial sectors.
+                            </p>
+                            <div class="flex justify-between items-center mb-4">
+                                <div>
+                                    <p class="text-sm text-gray-500">Partner</p>
+                                    <p class="font-bold">York</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Services</p>
+                                    <p class="font-bold">HVAC Solutions</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Coverage</p>
+                                    <p class="font-bold">Nationwide</p>
+                                </div>
+                            </div>
+                            <a href="https://gfg.com.pk/gac/" target="_blank" class="text-blue-700 font-semibold hover:text-blue-800 transition">
+                                Learn More <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- UniCol -->
+                    <div class="company-card bg-gray-50 rounded-lg overflow-hidden shadow-lg">
+                        <div class="h-48" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-1.jpg') center/cover;"></div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold mb-3">UniCol Limited</h3>
+                            <p class="text-gray-600 mb-4">
+                                Specialized chemical manufacturing providing innovative solutions for various industrial applications.
+                            </p>
+                            <div class="flex justify-between items-center mb-4">
+                                <div>
+                                    <p class="text-sm text-gray-500">Focus</p>
+                                    <p class="font-bold">Chemicals</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Markets</p>
+                                    <p class="font-bold">Domestic</p>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-500">Products</p>
+                                    <p class="font-bold">Industrial</p>
+                                </div>
+                            </div>
+                            <a href="#" class="text-purple-700 font-semibold hover:text-purple-800 transition">
                                 Learn More <i class="fas fa-arrow-right ml-2"></i>
                             </a>
                         </div>
@@ -410,34 +433,34 @@ export const establishedConcept = (c: Context) => {
                 
                 <div class="grid md:grid-cols-3 gap-8">
                     <div class="text-center">
-                        <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop" 
-                                 alt="Chairman" 
-                                 class="w-full h-full object-cover heritage-image">
+                        <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden shadow-lg">
+                            <img src="https://gfg.com.pk/cccl/wp-content/uploads/2020/10/Omar-Sb-150x150.jpg" 
+                                 alt="Omar Faruque - Chairman" 
+                                 class="w-full h-full object-cover scale-150">
                         </div>
-                        <h3 class="text-xl font-bold mb-1">Omar Faruque</h3>
+                        <h3 class="text-xl font-bold mb-1">Mr. Omar Faruque</h3>
                         <p class="text-gray-600 mb-2">Chairman</p>
-                        <p class="text-sm text-gray-500">Leading the group's strategic vision and global expansion</p>
+                        <p class="text-sm text-gray-500">Non-Executive Director, leading the group's strategic vision</p>
                     </div>
                     
                     <div class="text-center">
-                        <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop" 
-                                 alt="CEO" 
-                                 class="w-full h-full object-cover heritage-image">
+                        <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden shadow-lg">
+                            <img src="https://gfg.com.pk/cccl/wp-content/uploads/2020/10/Azam-Sb-150x150.jpg" 
+                                 alt="Azam Faruque - CEO" 
+                                 class="w-full h-full object-cover scale-150">
                         </div>
-                        <h3 class="text-xl font-bold mb-1">Azam Faruque</h3>
+                        <h3 class="text-xl font-bold mb-1">Mr. Azam Faruque</h3>
                         <p class="text-gray-600 mb-2">Chief Executive Officer</p>
-                        <p class="text-sm text-gray-500">Driving operational excellence and innovation</p>
+                        <p class="text-sm text-gray-500">Executive Director, driving operational excellence</p>
                     </div>
                     
                     <div class="text-center">
-                        <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden">
-                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop" 
-                                 alt="CFO" 
-                                 class="w-full h-full object-cover heritage-image">
+                        <div class="w-48 h-48 mx-auto mb-4 rounded-full overflow-hidden shadow-lg bg-gray-200">
+                            <div class="w-full h-full flex items-center justify-center">
+                                <i class="fas fa-user text-6xl text-gray-400"></i>
+                            </div>
                         </div>
-                        <h3 class="text-xl font-bold mb-1">Sarah Ahmed</h3>
+                        <h3 class="text-xl font-bold mb-1">Mr. Yasir Masood</h3>
                         <p class="text-gray-600 mb-2">Chief Financial Officer</p>
                         <p class="text-sm text-gray-500">Ensuring financial strength and sustainable growth</p>
                     </div>
@@ -445,46 +468,149 @@ export const establishedConcept = (c: Context) => {
             </div>
         </section>
         
+        <!-- Vision & Mission -->
+        <section class="py-20 bg-gradient-to-br from-green-900 to-blue-900 text-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h2 class="text-4xl font-bold mb-6">Our Vision</h2>
+                        <p class="text-lg leading-relaxed">
+                            To grow each of Our companies, and to venture into new lines of business, 
+                            in keeping with Our core values and commitment to excellence with a view to 
+                            ensuring value creation for Our stakeholders.
+                        </p>
+                    </div>
+                    <div>
+                        <h2 class="text-4xl font-bold mb-6">Our Mission</h2>
+                        <ul class="space-y-3 text-lg">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
+                                Provide customers with quality products and services
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
+                                Pursue profitability, diversification and sustained growth
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
+                                Contribute to the socio-economic advancement of Pakistan
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
+                                Engage outstanding professionals in all spheres of activity
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle mt-1 mr-3 text-gold"></i>
+                                Provide maximum returns to stakeholders & safeguard their interests
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
         <!-- Financial Highlights -->
-        <section id="financials" class="py-20 bg-gradient-to-br from-green-900 to-blue-900 text-white">
+        <section id="financials" class="py-20">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="text-center mb-16">
-                    <h2 class="text-5xl font-bold mb-4">Financial Highlights</h2>
-                    <p class="text-xl opacity-90 max-w-3xl mx-auto">
+                    <h2 class="text-5xl font-bold mb-4">Financial Performance</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
                         Consistent growth and strong financial performance across all business segments
                     </p>
                 </div>
                 
                 <div class="grid md:grid-cols-4 gap-8 mb-12">
                     <div class="stat-card p-6 rounded-lg">
-                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">Revenue Growth</p>
-                        <p class="text-3xl font-bold text-green-700">+12%</p>
-                        <p class="text-sm text-gray-500 mt-2">Year-over-Year</p>
+                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">Market Capitalization</p>
+                        <p class="text-3xl font-bold text-green-700">PKR 91.2M</p>
+                        <p class="text-sm text-gray-500 mt-2">2024 Performance</p>
                     </div>
                     
                     <div class="stat-card p-6 rounded-lg">
-                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">EBITDA Margin</p>
-                        <p class="text-3xl font-bold text-green-700">28.5%</p>
-                        <p class="text-sm text-gray-500 mt-2">Industry Leading</p>
+                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">Production Capacity</p>
+                        <p class="text-3xl font-bold text-green-700">4.2M</p>
+                        <p class="text-sm text-gray-500 mt-2">Tons/Year (Cement)</p>
                     </div>
                     
                     <div class="stat-card p-6 rounded-lg">
-                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">Return on Equity</p>
-                        <p class="text-3xl font-bold text-green-700">22.3%</p>
-                        <p class="text-sm text-gray-500 mt-2">5-Year Average</p>
+                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">Credit Rating</p>
+                        <p class="text-3xl font-bold text-green-700">A+</p>
+                        <p class="text-sm text-gray-500 mt-2">PACRA Rating</p>
                     </div>
                     
                     <div class="stat-card p-6 rounded-lg">
-                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">Dividend Yield</p>
-                        <p class="text-3xl font-bold text-green-700">6.8%</p>
-                        <p class="text-sm text-gray-500 mt-2">Consistent Returns</p>
+                        <p class="text-sm text-gray-600 uppercase tracking-wide mb-2">PSX Listed</p>
+                        <p class="text-3xl font-bold text-green-700">3</p>
+                        <p class="text-sm text-gray-500 mt-2">Companies</p>
                     </div>
                 </div>
                 
                 <div class="text-center">
-                    <a href="#" class="bg-white text-gray-900 px-8 py-4 rounded hover:bg-gray-100 transition font-semibold inline-block">
+                    <a href="#" class="bg-gradient-to-r from-green-700 to-blue-700 text-white px-8 py-4 rounded hover:opacity-90 transition font-semibold inline-block">
                         Download Annual Report 2024 <i class="fas fa-download ml-2"></i>
                     </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold mb-4">Get in Touch</h2>
+                    <p class="text-xl text-gray-600">Connect with us for business inquiries and investor relations</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold mb-6">Head Office</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt mt-1 mr-4 text-green-700"></i>
+                                <div>
+                                    <p class="font-semibold">Modern Motors House</p>
+                                    <p class="text-gray-600">Beaumont Road, Karachi - 75530</p>
+                                    <p class="text-gray-600">Pakistan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-phone mt-1 mr-4 text-green-700"></i>
+                                <div>
+                                    <p class="text-gray-600">+92 21 3568 3566</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope mt-1 mr-4 text-green-700"></i>
+                                <div>
+                                    <p class="text-gray-600">info@gfg.com.pk</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold mb-6">Quick Links</h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <a href="https://gfg.com.pk" target="_blank" class="text-gray-700 hover:text-green-700 transition">
+                                <i class="fas fa-globe mr-2"></i> Official Website
+                            </a>
+                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
+                                <i class="fas fa-file-alt mr-2"></i> Annual Reports
+                            </a>
+                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
+                                <i class="fas fa-chart-line mr-2"></i> Investor Relations
+                            </a>
+                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
+                                <i class="fas fa-briefcase mr-2"></i> Careers
+                            </a>
+                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
+                                <i class="fas fa-newspaper mr-2"></i> Press Releases
+                            </a>
+                            <a href="#" class="text-gray-700 hover:text-green-700 transition">
+                                <i class="fas fa-leaf mr-2"></i> Sustainability
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -494,19 +620,19 @@ export const establishedConcept = (c: Context) => {
             <div class="max-w-7xl mx-auto px-6">
                 <div class="grid md:grid-cols-4 gap-8 mb-8">
                     <div>
-                        <h3 class="text-2xl font-bold mb-4" style="font-family: 'Playfair Display', serif;">GFG</h3>
+                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo.png" alt="GFG Logo" class="h-8 mb-4 brightness-0 invert">
                         <p class="text-gray-400 text-sm">
-                            Building Pakistan's future through industrial excellence and sustainable growth.
+                            Building Pakistan's future through industrial excellence and sustainable growth since 1964.
                         </p>
                     </div>
                     
                     <div>
-                        <h4 class="font-semibold mb-4">Quick Links</h4>
+                        <h4 class="font-semibold mb-4">Our Companies</h4>
                         <ul class="space-y-2 text-sm text-gray-400">
-                            <li><a href="#" class="hover:text-white transition">About Us</a></li>
-                            <li><a href="#" class="hover:text-white transition">Our Companies</a></li>
-                            <li><a href="#" class="hover:text-white transition">Investor Relations</a></li>
-                            <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                            <li><a href="https://gfg.com.pk/cccl/" target="_blank" class="hover:text-white transition">Cherat Cement</a></li>
+                            <li><a href="https://gfg.com.pk/cpl/" target="_blank" class="hover:text-white transition">Cherat Packaging</a></li>
+                            <li><a href="https://gfg.com.pk/msm/" target="_blank" class="hover:text-white transition">Mirpurkhas Sugar Mills</a></li>
+                            <li><a href="#" class="hover:text-white transition">Greaves Pakistan</a></li>
                         </ul>
                     </div>
                     
@@ -514,28 +640,30 @@ export const establishedConcept = (c: Context) => {
                         <h4 class="font-semibold mb-4">Resources</h4>
                         <ul class="space-y-2 text-sm text-gray-400">
                             <li><a href="#" class="hover:text-white transition">Annual Reports</a></li>
-                            <li><a href="#" class="hover:text-white transition">Sustainability Report</a></li>
-                            <li><a href="#" class="hover:text-white transition">Press Releases</a></li>
-                            <li><a href="#" class="hover:text-white transition">Media Kit</a></li>
+                            <li><a href="#" class="hover:text-white transition">Financial Statements</a></li>
+                            <li><a href="#" class="hover:text-white transition">Corporate Governance</a></li>
+                            <li><a href="#" class="hover:text-white transition">Policies</a></li>
                         </ul>
                     </div>
                     
                     <div>
-                        <h4 class="font-semibold mb-4">Contact</h4>
-                        <p class="text-sm text-gray-400 mb-2">
-                            Modern Motors House<br>
-                            Beaumont Road, Karachi<br>
-                            Pakistan
-                        </p>
-                        <p class="text-sm text-gray-400">
-                            Tel: +92 21 3567 0000<br>
-                            Email: info@gfg.com.pk
-                        </p>
+                        <h4 class="font-semibold mb-4">Connect</h4>
+                        <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/company/ghulamfaruquegroup" target="_blank" class="text-gray-400 hover:text-white transition">
+                                <i class="fab fa-linkedin text-xl"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition">
+                                <i class="fab fa-facebook text-xl"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition">
+                                <i class="fab fa-twitter text-xl"></i>
+                            </a>
+                        </div>
                     </div>
                 </div>
                 
                 <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
-                    <p>&copy; 2024 Ghulam Faruque Group. All rights reserved. | Privacy Policy | Terms of Use</p>
+                    <p>&copy; 2024 Ghulam Faruque Group. All rights reserved. | <a href="#" class="hover:text-white">Privacy Policy</a> | <a href="#" class="hover:text-white">Terms of Use</a></p>
                 </div>
             </div>
         </footer>
