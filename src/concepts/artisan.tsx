@@ -258,9 +258,7 @@ export const artisanConcept = (c: Context) => {
         <nav class="fixed w-full bg-white bg-opacity-95 backdrop-blur-sm z-40 px-12 py-6 border-b border-gray-200">
             <div class="max-w-7xl mx-auto flex justify-between items-center">
                 <div class="flex items-center">
-                    <div class="text-3xl font-light" style="font-family: 'Cormorant Garamond', serif; color: var(--gfg-charcoal);">
-                        GFG
-                    </div>
+                    <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="Ghulam Faruque Group" class="h-10">
                 </div>
                 
                 <div class="hidden md:flex space-x-12">

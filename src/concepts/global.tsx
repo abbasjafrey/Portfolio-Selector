@@ -20,7 +20,7 @@ export const globalConcept = (c: Context) => {
         <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
         
         <!-- Chart.js for data visualization -->
-        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
         
         <style>
             :root {
@@ -185,7 +185,7 @@ export const globalConcept = (c: Context) => {
         <nav class="fixed w-full glass z-50 px-8 py-4">
             <div class="max-w-7xl mx-auto flex justify-between items-center">
                 <div class="flex items-center space-x-3">
-                    <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="GFG Logo" class="h-8 brightness-0 invert">
+                    <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="Ghulam Faruque Group" class="h-10 brightness-0 invert">
                 </div>
                 
                 <div class="hidden md:flex space-x-8">
@@ -501,8 +501,9 @@ export const globalConcept = (c: Context) => {
                 animate();
             }
             
-            // Wait for DOM to be fully loaded
-            document.addEventListener('DOMContentLoaded', function() {
+            // Initialize charts after a short delay to ensure canvas is ready
+            window.addEventListener('load', function() {
+                setTimeout(function() {
                 // Initialize charts with proper configuration
                 const chartConfig = {
                     responsive: true,
@@ -592,6 +593,7 @@ export const globalConcept = (c: Context) => {
                         }
                     });
                 }
+                }, 500); // Add 500ms delay to ensure canvas elements are fully rendered
             });
             
             // Smooth scroll

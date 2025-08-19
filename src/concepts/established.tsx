@@ -192,7 +192,7 @@ export const establishedConcept = (c: Context) => {
             <div class="max-w-7xl mx-auto px-6">
                 <div class="flex justify-between items-center h-20">
                     <div class="flex items-center">
-                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="GFG Logo" class="h-10">
+                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="Ghulam Faruque Group" class="h-12">
                     </div>
                     <div class="hidden md:flex space-x-8">
                         <a href="#heritage" class="nav-item text-gray-700 hover:text-gray-900 font-medium">Our Heritage</a>

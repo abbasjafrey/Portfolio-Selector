@@ -39,6 +39,7 @@ app.get('/', (c) => {
         <div class="min-h-screen py-20">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-16">
+                    <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="GFG Logo" class="h-16 mx-auto mb-8">
                     <h1 class="text-5xl font-bold text-gray-900 mb-4">
                         Ghulam Faruque Group
                     </h1>
