@@ -7,11 +7,13 @@ export const globalConcept = (c: Context) => {
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Ghulam Faruque Group - Innovating for Tomorrow. A global conglomerate driving sustainable growth through technology and innovation across Pakistan and beyond.">
-        <title>Ghulam Faruque Group - Global Innovation Leader</title>
+        <meta name="description" content="Ghulam Faruque Group - Fit for Purpose Industrial Solutions. Building sustainable infrastructure across Pakistan since 1964.">
+        <title>Ghulam Faruque Group - Sustainable Industrial Future</title>
         
-        <!-- Fonts -->
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <!-- Premium Fonts like Viriya Energy -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
         
         <!-- Tailwind CSS -->
         <script src="https://cdn.tailwindcss.com"></script>
@@ -19,582 +21,773 @@ export const globalConcept = (c: Context) => {
         <!-- Icons -->
         <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
         
-        <!-- Chart.js for data visualization -->
-        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <!-- GSAP for smooth animations -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
         
         <style>
-            :root {
-                --gfg-green: #00c896;
-                --gfg-blue: #003d7a;
-                --gfg-dark: #0a0e27;
-                --gfg-accent: #ff6b35;
-                --gfg-gray: #1a1f3a;
-            }
-            
             * {
                 margin: 0;
                 padding: 0;
                 box-sizing: border-box;
             }
             
+            :root {
+                --gfg-primary: #1a4d2e;
+                --gfg-secondary: #003d7a;
+                --gfg-accent: #00d4aa;
+                --gfg-light: #f7f9fb;
+                --gfg-dark: #0a0a0a;
+                --gfg-gray: #6b7280;
+            }
+            
             body {
                 font-family: 'Inter', sans-serif;
-                background-color: var(--gfg-dark);
-                color: #ffffff;
+                background-color: #ffffff;
+                color: var(--gfg-dark);
                 overflow-x: hidden;
+                line-height: 1.6;
             }
             
-            h1, h2, h3 {
-                font-family: 'Space Grotesk', sans-serif;
+            h1, h2, h3, h4 {
+                font-family: 'Syne', sans-serif;
                 font-weight: 700;
+                line-height: 1.1;
             }
             
-            /* Dark mode scrollbar */
+            /* Custom cursor like Viriya */
+            .cursor {
+                width: 40px;
+                height: 40px;
+                border: 2px solid var(--gfg-accent);
+                border-radius: 50%;
+                position: fixed;
+                pointer-events: none;
+                transition: all 0.2s ease;
+                z-index: 9999;
+                mix-blend-mode: difference;
+            }
+            
+            /* Smooth scrollbar */
             ::-webkit-scrollbar {
-                width: 10px;
+                width: 8px;
             }
             
             ::-webkit-scrollbar-track {
-                background: var(--gfg-dark);
+                background: var(--gfg-light);
             }
             
             ::-webkit-scrollbar-thumb {
-                background: var(--gfg-blue);
-                border-radius: 5px;
+                background: var(--gfg-primary);
+                border-radius: 4px;
             }
             
-            /* Gradient text */
-            .gradient-text {
-                background: linear-gradient(135deg, var(--gfg-green) 0%, var(--gfg-blue) 100%);
+            /* Navigation styles */
+            .nav-link {
+                position: relative;
+                font-weight: 500;
+                transition: color 0.3s ease;
+            }
+            
+            .nav-link::after {
+                content: '';
+                position: absolute;
+                bottom: -8px;
+                left: 0;
+                width: 0;
+                height: 2px;
+                background: var(--gfg-accent);
+                transition: width 0.3s ease;
+            }
+            
+            .nav-link:hover::after {
+                width: 100%;
+            }
+            
+            /* Button styles */
+            .btn-primary {
+                background: linear-gradient(135deg, var(--gfg-primary) 0%, var(--gfg-secondary) 100%);
+                position: relative;
+                overflow: hidden;
+                transition: transform 0.3s ease;
+            }
+            
+            .btn-primary:hover {
+                transform: translateY(-2px);
+            }
+            
+            .btn-primary::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: -100%;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+                transition: left 0.5s ease;
+            }
+            
+            .btn-primary:hover::before {
+                left: 100%;
+            }
+            
+            /* Card hover effect */
+            .service-card {
+                background: #ffffff;
+                border: 1px solid #e5e7eb;
+                transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            }
+            
+            .service-card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+                border-color: var(--gfg-accent);
+            }
+            
+            /* Number counter animation */
+            .counter {
+                font-family: 'Syne', sans-serif;
+                font-weight: 800;
+                background: linear-gradient(135deg, var(--gfg-primary) 0%, var(--gfg-accent) 100%);
                 -webkit-background-clip: text;
                 -webkit-text-fill-color: transparent;
                 background-clip: text;
             }
             
-            /* Glassmorphism effect */
-            .glass {
-                background: rgba(255, 255, 255, 0.05);
-                backdrop-filter: blur(10px);
-                border: 1px solid rgba(255, 255, 255, 0.1);
+            /* Gradient text */
+            .gradient-text {
+                background: linear-gradient(135deg, var(--gfg-primary) 0%, var(--gfg-accent) 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
             }
             
-            /* Animated gradient background */
-            .animated-gradient {
-                background: linear-gradient(135deg, var(--gfg-green), var(--gfg-blue), var(--gfg-accent));
-                background-size: 300% 300%;
-                animation: gradient-animation 15s ease infinite;
-            }
-            
-            @keyframes gradient-animation {
-                0% { background-position: 0% 50%; }
-                50% { background-position: 100% 50%; }
-                100% { background-position: 0% 50%; }
-            }
-            
-            /* Card hover effects */
-            .hover-card {
-                transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-                cursor: pointer;
-            }
-            
-            .hover-card:hover {
-                transform: translateY(-10px) scale(1.02);
-                box-shadow: 0 20px 40px rgba(0, 198, 150, 0.3);
-            }
-            
-            /* Network animation */
-            .network-line {
-                stroke-dasharray: 1000;
-                stroke-dashoffset: 1000;
-                animation: draw 3s linear forwards;
-            }
-            
-            @keyframes draw {
-                to {
-                    stroke-dashoffset: 0;
-                }
-            }
-            
-            /* Floating animation */
-            @keyframes float {
-                0%, 100% { transform: translateY(0px); }
-                50% { transform: translateY(-20px); }
-            }
-            
-            .float {
-                animation: float 3s ease-in-out infinite;
-            }
-            
-            /* Glow effect */
-            .glow {
-                box-shadow: 0 0 20px rgba(0, 198, 150, 0.5);
-            }
-            
-            /* Custom navigation */
-            .nav-link {
+            /* Image reveal animation */
+            .image-reveal {
                 position: relative;
                 overflow: hidden;
             }
             
-            .nav-link::before {
+            .image-reveal::before {
                 content: '';
                 position: absolute;
-                bottom: 0;
-                left: -100%;
-                width: 100%;
-                height: 2px;
-                background: var(--gfg-green);
-                transition: left 0.3s ease;
-            }
-            
-            .nav-link:hover::before {
+                top: 0;
                 left: 0;
+                width: 100%;
+                height: 100%;
+                background: var(--gfg-primary);
+                transform: translateX(-100%);
+                transition: transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
             }
             
-            /* Data card animations */
-            .data-card {
-                opacity: 0;
-                transform: translateY(30px);
-                animation: slideInUp 0.6s forwards;
+            .image-reveal.active::before {
+                transform: translateX(100%);
             }
             
-            @keyframes slideInUp {
-                to {
-                    opacity: 1;
-                    transform: translateY(0);
+            /* Section padding */
+            .section-padding {
+                padding: 100px 0;
+            }
+            
+            @media (max-width: 768px) {
+                .section-padding {
+                    padding: 60px 0;
                 }
             }
             
-            .data-card:nth-child(1) { animation-delay: 0.1s; }
-            .data-card:nth-child(2) { animation-delay: 0.2s; }
-            .data-card:nth-child(3) { animation-delay: 0.3s; }
-            .data-card:nth-child(4) { animation-delay: 0.4s; }
-            
-            @keyframes pulse {
-                0%, 100% { opacity: 1; }
-                50% { opacity: 0.5; }
+            /* Sticky section */
+            .sticky-section {
+                position: sticky;
+                top: 0;
             }
             
-            .pulse {
-                animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+            /* Text reveal animation */
+            .text-reveal {
+                overflow: hidden;
+            }
+            
+            .text-reveal span {
+                display: inline-block;
+                transform: translateY(100%);
+                transition: transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+            }
+            
+            .text-reveal.active span {
+                transform: translateY(0);
+            }
+            
+            /* Parallax effect */
+            .parallax {
+                will-change: transform;
+            }
+            
+            /* Noise texture overlay */
+            .noise::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                opacity: 0.03;
+                background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' /%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' /%3E%3C/svg%3E");
             }
         </style>
     </head>
     <body>
-        <!-- Futuristic Navigation -->
-        <nav class="fixed w-full glass z-50 px-8 py-4">
-            <div class="max-w-7xl mx-auto flex justify-between items-center">
-                <div class="flex items-center space-x-3">
-                    <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="Ghulam Faruque Group" class="h-10 brightness-0 invert">
-                </div>
-                
-                <div class="hidden md:flex space-x-8">
-                    <a href="#overview" class="nav-link text-gray-300 hover:text-white transition">Overview</a>
-                    <a href="#global" class="nav-link text-gray-300 hover:text-white transition">Global Reach</a>
-                    <a href="#innovation" class="nav-link text-gray-300 hover:text-white transition">Innovation</a>
-                    <a href="#data" class="nav-link text-gray-300 hover:text-white transition">Data Center</a>
-                    <a href="#ventures" class="nav-link text-gray-300 hover:text-white transition">Ventures</a>
-                    <a href="#future" class="nav-link text-gray-300 hover:text-white transition">Future</a>
-                </div>
-                
-                <div class="flex items-center space-x-4">
-                    <button class="p-2 glass rounded-lg hover:bg-white hover:bg-opacity-10 transition">
-                        <i class="fas fa-search"></i>
-                    </button>
-                    <button class="px-6 py-2 animated-gradient rounded-lg font-semibold hover:shadow-lg transition">
-                        Connect
-                    </button>
+        <!-- Custom Cursor -->
+        <div class="cursor"></div>
+        
+        <!-- Navigation -->
+        <nav class="fixed w-full bg-white/95 backdrop-blur-md z-50 border-b border-gray-100">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex justify-between items-center h-20">
+                    <div class="flex items-center">
+                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="Ghulam Faruque Group" class="h-10">
+                    </div>
+                    
+                    <div class="hidden md:flex items-center space-x-8">
+                        <a href="#about" class="nav-link text-gray-700 hover:text-black transition">About</a>
+                        <a href="#solutions" class="nav-link text-gray-700 hover:text-black transition">Solutions</a>
+                        <a href="#companies" class="nav-link text-gray-700 hover:text-black transition">Companies</a>
+                        <a href="#impact" class="nav-link text-gray-700 hover:text-black transition">Impact</a>
+                        <a href="#sustainability" class="nav-link text-gray-700 hover:text-black transition">Sustainability</a>
+                        <a href="#news" class="nav-link text-gray-700 hover:text-black transition">News</a>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                        <button class="p-2 hover:bg-gray-100 rounded-full transition">
+                            <i class="fas fa-search text-gray-700"></i>
+                        </button>
+                        <button class="btn-primary text-white px-6 py-3 rounded-full font-medium">
+                            Get in Touch
+                        </button>
+                    </div>
                 </div>
             </div>
         </nav>
         
-        <!-- Hero Section with Video Background -->
-        <section class="relative h-screen flex items-center justify-center overflow-hidden">
-            <!-- Animated particle background -->
-            <div class="absolute inset-0">
-                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-blue-900/20 to-green-900/20"></div>
-                <canvas id="particles" class="absolute inset-0"></canvas>
-                <!-- Background image from GFG -->
-                <img src="https://gfg.com.pk/wp-content/uploads/2021/10/GPPL-MainBanner.png" 
-                     alt="GFG Operations" 
-                     class="absolute inset-0 w-full h-full object-cover opacity-20">
+        <!-- Hero Section - Viriya Style -->
+        <section class="min-h-screen flex items-center relative overflow-hidden pt-20">
+            <div class="absolute inset-0 z-0">
+                <div class="grid grid-cols-3 h-full">
+                    <div class="bg-gradient-to-br from-green-50 to-transparent"></div>
+                    <div class="bg-gradient-to-b from-blue-50 to-transparent"></div>
+                    <div class="bg-gradient-to-bl from-green-50 to-transparent"></div>
+                </div>
             </div>
             
-            <!-- Hero Content -->
-            <div class="relative z-10 text-center max-w-6xl mx-auto px-6">
-                <div class="mb-6">
-                    <span class="text-sm tracking-[0.3em] uppercase text-green-400">Ghulam Faruque Group</span>
-                </div>
-                <h1 class="text-6xl md:text-8xl font-black mb-6">
-                    <span class="gradient-text">Innovating</span>
-                    <br>
-                    <span class="text-white">Tomorrow</span>
-                </h1>
-                
-                <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
-                    60 years of transforming industries through technology, sustainability, and human potential across Pakistan and beyond
-                </p>
-                
-                <div class="flex flex-col md:flex-row gap-4 justify-center mb-12">
-                    <button class="px-8 py-4 glass rounded-lg font-semibold hover:bg-white hover:bg-opacity-10 transition">
-                        <i class="fas fa-play mr-2"></i> Watch Vision 2030
-                    </button>
-                    <button class="px-8 py-4 border border-green-500 text-green-500 rounded-lg font-semibold hover:bg-green-500 hover:text-white transition">
-                        Explore Innovations
-                    </button>
-                </div>
-                
-                <!-- Live metrics ticker -->
-                <div class="glass rounded-lg p-4 inline-flex space-x-8">
-                    <div class="text-center">
-                        <p class="text-2xl font-bold gradient-text">PKR 91.2M</p>
-                        <p class="text-xs text-gray-400">Market Cap</p>
+            <div class="max-w-7xl mx-auto px-6 relative z-10">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="mb-6">
+                            <span class="text-sm font-semibold text-gray-600 uppercase tracking-wider">Since 1964</span>
+                        </div>
+                        <h1 class="text-6xl md:text-7xl font-bold mb-6">
+                            <span class="gradient-text">Fit for Purpose</span><br>
+                            <span>Industrial Solutions</span>
+                        </h1>
+                        <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                            We develop sustainable industrial solutions that power Pakistan's growth. 
+                            From cement to packaging, sugar to engineering - we deliver excellence 
+                            tailored to each sector's unique needs.
+                        </p>
+                        <div class="flex flex-wrap gap-4">
+                            <button class="btn-primary text-white px-8 py-4 rounded-full font-medium">
+                                Explore Our Solutions
+                            </button>
+                            <button class="border-2 border-gray-900 text-gray-900 px-8 py-4 rounded-full font-medium hover:bg-gray-900 hover:text-white transition">
+                                View Projects
+                            </button>
+                        </div>
                     </div>
-                    <div class="text-center">
-                        <p class="text-2xl font-bold gradient-text">6</p>
-                        <p class="text-xs text-gray-400">Companies</p>
-                    </div>
-                    <div class="text-center">
-                        <p class="text-2xl font-bold gradient-text">10K+</p>
-                        <p class="text-xs text-gray-400">Employees</p>
-                    </div>
-                    <div class="text-center">
-                        <p class="text-2xl font-bold text-green-500">A+</p>
-                        <p class="text-xs text-gray-400">Credit Rating</p>
+                    
+                    <div class="relative">
+                        <div class="image-reveal rounded-2xl overflow-hidden">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg" 
+                                 alt="GFG Operations" 
+                                 class="w-full h-auto rounded-2xl">
+                        </div>
+                        <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-xl shadow-lg">
+                            <p class="text-4xl font-bold gradient-text">60+</p>
+                            <p class="text-sm text-gray-600">Years of Excellence</p>
+                        </div>
                     </div>
                 </div>
             </div>
             
             <!-- Scroll indicator -->
             <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2">
-                <div class="w-6 h-10 border-2 border-white rounded-full flex justify-center">
-                    <div class="w-1 h-3 bg-white rounded-full mt-2 animate-bounce"></div>
+                <div class="flex flex-col items-center">
+                    <span class="text-xs uppercase tracking-wider text-gray-600 mb-2">Scroll</span>
+                    <div class="w-px h-12 bg-gradient-to-b from-gray-400 to-transparent"></div>
                 </div>
             </div>
         </section>
         
-        <!-- Real-time Data Dashboard -->
-        <section id="data" class="py-20">
+        <!-- Numbers Section - Like Viriya -->
+        <section class="section-padding bg-gray-50">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="text-center mb-16">
-                    <h2 class="text-5xl font-bold mb-4">
-                        <span class="gradient-text">Live Performance</span>
-                    </h2>
-                    <p class="text-xl text-gray-400">Real-time insights across all operations</p>
+                    <h2 class="text-5xl font-bold mb-4">GFG in Numbers</h2>
+                    <p class="text-xl text-gray-600">Our impact across industries</p>
                 </div>
                 
-                <div class="grid md:grid-cols-3 gap-6">
-                    <!-- Production Metrics -->
-                    <div class="glass rounded-lg p-6">
-                        <div class="flex justify-between items-center mb-4">
-                            <h3 class="font-semibold">Cement Production</h3>
-                            <span class="text-xs text-green-500">↑ Active</span>
-                        </div>
-                        <div class="space-y-2 mb-4">
-                            <div class="flex justify-between text-sm">
-                                <span class="text-gray-400">Daily Output</span>
-                                <span class="text-green-400">13,000 TPD</span>
-                            </div>
-                            <div class="flex justify-between text-sm">
-                                <span class="text-gray-400">Annual Capacity</span>
-                                <span class="text-green-400">4.2M Tons</span>
-                            </div>
-                            <div class="flex justify-between text-sm">
-                                <span class="text-gray-400">Efficiency</span>
-                                <span class="text-green-400">98.5%</span>
-                            </div>
-                        </div>
-                        <canvas id="productionChart" height="150"></canvas>
+                <div class="grid md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <p class="text-5xl font-bold counter mb-2">4.2M</p>
+                        <p class="text-gray-600 font-medium">Tons/Year</p>
+                        <p class="text-sm text-gray-500">Cement Production Capacity</p>
                     </div>
-                    
-                    <!-- Packaging Output -->
-                    <div class="glass rounded-lg p-6">
-                        <div class="flex justify-between items-center mb-4">
-                            <h3 class="font-semibold">Packaging Lines</h3>
-                            <span class="text-xs text-blue-500">Running</span>
-                        </div>
-                        <div class="space-y-2 mb-4">
-                            <div class="flex justify-between text-sm">
-                                <span class="text-gray-400">PP Bags</span>
-                                <span class="text-blue-400">165M/Year</span>
-                            </div>
-                            <div class="flex justify-between text-sm">
-                                <span class="text-gray-400">Kraft Paper</span>
-                                <span class="text-blue-400">50M/Year</span>
-                            </div>
-                            <div class="flex justify-between text-sm">
-                                <span class="text-gray-400">Export Markets</span>
-                                <span class="text-blue-400">8 Countries</span>
-                            </div>
-                        </div>
-                        <canvas id="packagingChart" height="150"></canvas>
+                    <div class="text-center">
+                        <p class="text-5xl font-bold counter mb-2">165M</p>
+                        <p class="text-gray-600 font-medium">Bags/Year</p>
+                        <p class="text-sm text-gray-500">Packaging Production</p>
                     </div>
-                    
-                    <!-- Sugar Production -->
-                    <div class="glass rounded-lg p-6">
-                        <div class="flex justify-between items-center mb-4">
-                            <h3 class="font-semibold">Sugar Mills</h3>
-                            <span class="text-xs text-orange-500">Seasonal</span>
-                        </div>
-                        <div class="space-y-2 mb-4">
-                            <div class="flex justify-between text-sm">
-                                <span class="text-gray-400">Crushing Capacity</span>
-                                <span class="text-orange-400">12,500 TCD</span>
-                            </div>
-                            <div class="flex justify-between text-sm">
-                                <span class="text-gray-400">Farmers</span>
-                                <span class="text-orange-400">25,000+</span>
-                            </div>
-                            <div class="flex justify-between text-sm">
-                                <span class="text-gray-400">Since</span>
-                                <span class="text-orange-400">1964</span>
-                            </div>
-                        </div>
-                        <canvas id="sugarChart" height="150"></canvas>
+                    <div class="text-center">
+                        <p class="text-5xl font-bold counter mb-2">25K+</p>
+                        <p class="text-gray-600 font-medium">Farmers</p>
+                        <p class="text-sm text-gray-500">Agricultural Partners</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-5xl font-bold counter mb-2">10K+</p>
+                        <p class="text-gray-600 font-medium">Employees</p>
+                        <p class="text-sm text-gray-500">Across 6 Companies</p>
                     </div>
                 </div>
             </div>
         </section>
         
-        <!-- Dynamic Ventures Grid -->
-        <section id="ventures" class="py-20">
+        <!-- Fit for Purpose Section -->
+        <section class="section-padding relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <div class="mb-6">
+                            <span class="text-sm font-semibold gradient-text uppercase tracking-wider">Our Approach</span>
+                        </div>
+                        <h2 class="text-5xl font-bold mb-6">
+                            Fit for Purpose<br>
+                            Brand Promise
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                            For Ghulam Faruque Group, industrial excellence must be adapted to each reality. 
+                            Our "fit for purpose" approach reflects our commitment to developing customized 
+                            solutions that exactly meet every sector's needs.
+                        </p>
+                        <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                            By simplifying access to quality infrastructure and sustainable production, 
+                            we are building a path towards Pakistan's prosperous future.
+                        </p>
+                        <a href="#" class="inline-flex items-center text-lg font-medium gradient-text hover:opacity-80 transition">
+                            Learn More About Our Approach 
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-2.jpg" 
+                                 alt="Cement Operations" 
+                                 class="rounded-xl w-full h-48 object-cover">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-3.jpg" 
+                                 alt="Sugar Mills" 
+                                 class="rounded-xl w-full h-64 object-cover">
+                        </div>
+                        <div class="space-y-4 pt-8">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2021/10/GPPL-MainBanner.png" 
+                                 alt="Engineering" 
+                                 class="rounded-xl w-full h-64 object-cover">
+                            <img src="https://gfg.com.pk/wp-content/uploads/2024/03/GAC-website-Title-Page.jpg" 
+                                 alt="HVAC Solutions" 
+                                 class="rounded-xl w-full h-48 object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Companies Grid - Clean like Viriya -->
+        <section id="companies" class="section-padding bg-gray-50">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="text-center mb-16">
-                    <h2 class="text-5xl font-bold mb-4">
-                        <span class="gradient-text">Our Ventures</span>
-                    </h2>
-                    <p class="text-xl text-gray-400">Six companies, one vision of excellence</p>
+                    <h2 class="text-5xl font-bold mb-4">Our Companies</h2>
+                    <p class="text-xl text-gray-600">Six specialized ventures, one unified vision</p>
                 </div>
                 
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="grid md:grid-cols-3 gap-8">
                     <!-- Cherat Cement -->
-                    <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-2.jpg') center/cover;"></div>
-                        <div class="p-6">
-                            <img src="https://gfg.com.pk/cccl/wp-content/uploads/2019/11/logo.png" alt="Cherat Cement" class="h-8 mb-3 brightness-0 invert">
-                            <h3 class="text-xl font-bold mb-2">Cherat Cement</h3>
-                            <p class="text-sm text-gray-400 mb-4">Smart manufacturing with 3 production lines</p>
-                            <div class="flex justify-between items-center">
-                                <span class="text-xs glass px-3 py-1 rounded-full">Manufacturing</span>
-                                <i class="fas fa-arrow-right text-green-500 group-hover:translate-x-2 transition"></i>
-                            </div>
+                    <div class="service-card p-8 rounded-2xl">
+                        <div class="mb-6">
+                            <img src="https://gfg.com.pk/cccl/wp-content/uploads/2019/11/logo.png" alt="Cherat Cement" class="h-12">
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Cherat Cement</h3>
+                        <p class="text-gray-600 mb-4">
+                            State-of-the-art cement manufacturing with 3 production lines and 4.2M tons annual capacity.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-semibold gradient-text">Manufacturing</span>
+                            <a href="https://gfg.com.pk/cccl/" target="_blank" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition">
+                                <i class="fas fa-arrow-right text-sm"></i>
+                            </a>
                         </div>
                     </div>
                     
                     <!-- Cherat Packaging -->
-                    <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2021/12/KHQ_3046.jpg') center/cover;"></div>
-                        <div class="p-6">
-                            <img src="https://gfg.com.pk/cpl/wp-content/uploads/2019/09/CPL-Logo-Small.png" alt="Cherat Packaging" class="h-8 mb-3 brightness-0 invert">
-                            <h3 class="text-xl font-bold mb-2">Cherat Packaging</h3>
-                            <p class="text-sm text-gray-400 mb-4">Sustainable packaging solutions worldwide</p>
-                            <div class="flex justify-between items-center">
-                                <span class="text-xs glass px-3 py-1 rounded-full">Packaging</span>
-                                <i class="fas fa-arrow-right text-blue-500 group-hover:translate-x-2 transition"></i>
-                            </div>
+                    <div class="service-card p-8 rounded-2xl">
+                        <div class="mb-6">
+                            <img src="https://gfg.com.pk/cpl/wp-content/uploads/2019/09/CPL-Logo-Small.png" alt="Cherat Packaging" class="h-12">
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Cherat Packaging</h3>
+                        <p class="text-gray-600 mb-4">
+                            Leading producer of PP and Kraft paper bags with 165M bags annual production.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-semibold gradient-text">Packaging</span>
+                            <a href="https://gfg.com.pk/cpl/" target="_blank" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition">
+                                <i class="fas fa-arrow-right text-sm"></i>
+                            </a>
                         </div>
                     </div>
                     
-                    <!-- Mirpurkhas Sugar -->
-                    <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-3.jpg') center/cover;"></div>
-                        <div class="p-6">
-                            <img src="https://gfg.com.pk/msm/wp-content/uploads/2019/09/MirpurkhasSugarMillsLimited-Small.png" alt="MSM" class="h-8 mb-3 brightness-0 invert">
-                            <h3 class="text-xl font-bold mb-2">Mirpurkhas Sugar</h3>
-                            <p class="text-sm text-gray-400 mb-4">Agricultural excellence since 1964</p>
-                            <div class="flex justify-between items-center">
-                                <span class="text-xs glass px-3 py-1 rounded-full">Agriculture</span>
-                                <i class="fas fa-arrow-right text-amber-500 group-hover:translate-x-2 transition"></i>
-                            </div>
+                    <!-- Mirpurkhas Sugar Mills -->
+                    <div class="service-card p-8 rounded-2xl">
+                        <div class="mb-6">
+                            <img src="https://gfg.com.pk/msm/wp-content/uploads/2019/09/MirpurkhasSugarMillsLimited-Small.png" alt="MSM" class="h-12">
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Mirpurkhas Sugar Mills</h3>
+                        <p class="text-gray-600 mb-4">
+                            Pioneer sugar manufacturer supporting 25,000+ farmers with 12,500 TCD capacity.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-semibold gradient-text">Agriculture</span>
+                            <a href="https://gfg.com.pk/msm/" target="_blank" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition">
+                                <i class="fas fa-arrow-right text-sm"></i>
+                            </a>
                         </div>
                     </div>
                     
                     <!-- Greaves Pakistan -->
-                    <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2021/10/GPPL-MainBanner.png') center/cover;"></div>
-                        <div class="p-6">
-                            <h3 class="text-xl font-bold mb-2">Greaves Pakistan</h3>
-                            <p class="text-sm text-gray-400 mb-4">Engineering solutions for infrastructure</p>
-                            <div class="flex justify-between items-center">
-                                <span class="text-xs glass px-3 py-1 rounded-full">Engineering</span>
-                                <i class="fas fa-arrow-right text-purple-500 group-hover:translate-x-2 transition"></i>
+                    <div class="service-card p-8 rounded-2xl">
+                        <div class="mb-6">
+                            <div class="h-12 flex items-center">
+                                <span class="text-2xl font-bold text-gray-700">GREAVES</span>
                             </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Greaves Pakistan</h3>
+                        <p class="text-gray-600 mb-4">
+                            Engineering excellence with 500+ completed projects across 15+ industries.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-semibold gradient-text">Engineering</span>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition">
+                                <i class="fas fa-arrow-right text-sm"></i>
+                            </a>
                         </div>
                     </div>
                     
                     <!-- Greaves Airconditioning -->
-                    <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2024/03/GAC-website-Title-Page.jpg') center/cover;"></div>
-                        <div class="p-6">
-                            <img src="https://gfg.com.pk/gac/wp-content/uploads/2019/09/York-Logo.png" alt="York" class="h-6 mb-3 brightness-0 invert">
-                            <h3 class="text-xl font-bold mb-2">Greaves AC</h3>
-                            <p class="text-sm text-gray-400 mb-4">York HVAC solutions nationwide</p>
-                            <div class="flex justify-between items-center">
-                                <span class="text-xs glass px-3 py-1 rounded-full">HVAC</span>
-                                <i class="fas fa-arrow-right text-cyan-500 group-hover:translate-x-2 transition"></i>
-                            </div>
+                    <div class="service-card p-8 rounded-2xl">
+                        <div class="mb-6">
+                            <img src="https://gfg.com.pk/gac/wp-content/uploads/2019/09/York-Logo.png" alt="York" class="h-10">
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Greaves Airconditioning</h3>
+                        <p class="text-gray-600 mb-4">
+                            Exclusive York distributor providing nationwide HVAC solutions.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-semibold gradient-text">HVAC</span>
+                            <a href="https://gfg.com.pk/gac/" target="_blank" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition">
+                                <i class="fas fa-arrow-right text-sm"></i>
+                            </a>
                         </div>
                     </div>
                     
                     <!-- UniCol -->
-                    <div class="glass rounded-lg overflow-hidden hover-card group">
-                        <div class="h-32" style="background: url('https://gfg.com.pk/wp-content/uploads/2020/01/gfg-mainbanner-1.jpg') center/cover;"></div>
-                        <div class="p-6">
-                            <h3 class="text-xl font-bold mb-2">UniCol Limited</h3>
-                            <p class="text-sm text-gray-400 mb-4">Chemical solutions for industries</p>
-                            <div class="flex justify-between items-center">
-                                <span class="text-xs glass px-3 py-1 rounded-full">Chemicals</span>
-                                <i class="fas fa-arrow-right text-pink-500 group-hover:translate-x-2 transition"></i>
+                    <div class="service-card p-8 rounded-2xl">
+                        <div class="mb-6">
+                            <div class="h-12 flex items-center">
+                                <span class="text-2xl font-bold text-purple-700">UNICOL</span>
+                            </div>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">UniCol Limited</h3>
+                        <p class="text-gray-600 mb-4">
+                            Specialized chemical manufacturing for diverse industrial applications.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm font-semibold gradient-text">Chemicals</span>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-gray-200 transition">
+                                <i class="fas fa-arrow-right text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sustainability Section -->
+        <section id="sustainability" class="section-padding relative">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <img src="https://gfg.com.pk/cccl/wp-content/uploads/2020/01/P5180535-min-1024x768.jpg" 
+                             alt="Sustainable Operations" 
+                             class="rounded-2xl w-full">
+                    </div>
+                    <div>
+                        <div class="mb-6">
+                            <span class="text-sm font-semibold gradient-text uppercase tracking-wider">Sustainability</span>
+                        </div>
+                        <h2 class="text-5xl font-bold mb-6">
+                            Building a<br>
+                            Sustainable Future
+                        </h2>
+                        <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                            We're committed to reducing our environmental footprint while maximizing 
+                            our positive impact on communities. Through innovative technologies and 
+                            sustainable practices, we're leading Pakistan's industrial transformation.
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-leaf text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Environmental Stewardship</h4>
+                                    <p class="text-gray-600">Solar integration and energy-efficient production</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-users text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Community Development</h4>
+                                    <p class="text-gray-600">Supporting 25,000+ farmers and local communities</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-recycle text-purple-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-1">Circular Economy</h4>
+                                    <p class="text-gray-600">Waste reduction and resource optimization</p>
+                                </div>
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Section -->
+        <section class="section-padding bg-gradient-to-br from-green-900 to-blue-900 text-white relative overflow-hidden">
+            <div class="absolute inset-0 noise"></div>
+            <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+                <h2 class="text-5xl font-bold mb-6">
+                    Ready to Build Together?
+                </h2>
+                <p class="text-xl mb-8 opacity-90">
+                    Partner with us to create sustainable industrial solutions that drive Pakistan's growth.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <button class="bg-white text-gray-900 px-8 py-4 rounded-full font-medium hover:bg-gray-100 transition">
+                        Get in Touch
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-4 rounded-full font-medium hover:bg-white hover:text-gray-900 transition">
+                        View Annual Report
+                    </button>
                 </div>
             </div>
         </section>
         
         <!-- Footer -->
-        <footer class="py-12 border-t border-gray-800">
+        <footer class="bg-white py-16 border-t border-gray-100">
             <div class="max-w-7xl mx-auto px-6">
-                <div class="text-center text-sm text-gray-400">
-                    <p>&copy; 2024 Ghulam Faruque Group. All rights reserved.</p>
+                <div class="grid md:grid-cols-4 gap-8 mb-12">
+                    <div>
+                        <img src="https://gfg.com.pk/wp-content/uploads/2019/09/gfglogo-300x58.png" alt="GFG" class="h-10 mb-6">
+                        <p class="text-gray-600 text-sm">
+                            Building Pakistan's industrial future through excellence and innovation since 1964.
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-4">Companies</h4>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li><a href="https://gfg.com.pk/cccl/" class="hover:text-black transition">Cherat Cement</a></li>
+                            <li><a href="https://gfg.com.pk/cpl/" class="hover:text-black transition">Cherat Packaging</a></li>
+                            <li><a href="https://gfg.com.pk/msm/" class="hover:text-black transition">Mirpurkhas Sugar Mills</a></li>
+                            <li><a href="#" class="hover:text-black transition">Greaves Pakistan</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-4">Quick Links</h4>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li><a href="#" class="hover:text-black transition">About Us</a></li>
+                            <li><a href="#" class="hover:text-black transition">Investor Relations</a></li>
+                            <li><a href="#" class="hover:text-black transition">Sustainability</a></li>
+                            <li><a href="#" class="hover:text-black transition">Careers</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold mb-4">Contact</h4>
+                        <p class="text-sm text-gray-600 mb-4">
+                            Modern Motors House<br>
+                            Beaumont Road, Karachi<br>
+                            Pakistan
+                        </p>
+                        <p class="text-sm text-gray-600">
+                            +92 21 3568 3566
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-sm text-gray-600">
+                        © 2024 Ghulam Faruque Group. All rights reserved.
+                    </p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-400 hover:text-black transition">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-black transition">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-black transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </footer>
         
         <script>
-            // Particle animation
-            const canvas = document.getElementById('particles');
-            if (canvas) {
-                const ctx = canvas.getContext('2d');
-                canvas.width = window.innerWidth;
-                canvas.height = window.innerHeight;
+            // Custom cursor
+            const cursor = document.querySelector('.cursor');
+            if (cursor) {
+                document.addEventListener('mousemove', (e) => {
+                    cursor.style.left = e.clientX - 20 + 'px';
+                    cursor.style.top = e.clientY - 20 + 'px';
+                });
                 
-                const particles = [];
-                for (let i = 0; i < 50; i++) {
-                    particles.push({
-                        x: Math.random() * canvas.width,
-                        y: Math.random() * canvas.height,
-                        size: Math.random() * 2,
-                        speedX: (Math.random() - 0.5) * 0.5,
-                        speedY: (Math.random() - 0.5) * 0.5
-                    });
-                }
-                
-                function animate() {
-                    ctx.clearRect(0, 0, canvas.width, canvas.height);
-                    
-                    particles.forEach(particle => {
-                        particle.x += particle.speedX;
-                        particle.y += particle.speedY;
-                        
-                        if (particle.x < 0 || particle.x > canvas.width) particle.speedX *= -1;
-                        if (particle.y < 0 || particle.y > canvas.height) particle.speedY *= -1;
-                        
-                        ctx.beginPath();
-                        ctx.arc(particle.x, particle.y, particle.size, 0, Math.PI * 2);
-                        ctx.fillStyle = 'rgba(0, 198, 150, 0.5)';
-                        ctx.fill();
+                document.querySelectorAll('a, button').forEach(element => {
+                    element.addEventListener('mouseenter', () => {
+                        cursor.style.transform = 'scale(1.5)';
+                        cursor.style.borderColor = 'var(--gfg-primary)';
                     });
                     
-                    requestAnimationFrame(animate);
-                }
-                animate();
+                    element.addEventListener('mouseleave', () => {
+                        cursor.style.transform = 'scale(1)';
+                        cursor.style.borderColor = 'var(--gfg-accent)';
+                    });
+                });
             }
             
-            // Initialize charts after a short delay to ensure canvas is ready
-            window.addEventListener('load', function() {
-                setTimeout(function() {
-                // Initialize charts with proper configuration
-                const chartConfig = {
-                    responsive: true,
-                    maintainAspectRatio: false,
-                    plugins: {
-                        legend: {
-                            display: false
-                        }
-                    },
-                    scales: {
-                        x: {
-                            grid: {
-                                color: 'rgba(255, 255, 255, 0.1)'
-                            },
-                            ticks: {
-                                color: 'rgba(255, 255, 255, 0.5)'
-                            }
-                        },
-                        y: {
-                            grid: {
-                                color: 'rgba(255, 255, 255, 0.1)'
-                            },
-                            ticks: {
-                                color: 'rgba(255, 255, 255, 0.5)'
-                            }
-                        }
+            // GSAP Animations
+            gsap.registerPlugin(ScrollTrigger);
+            
+            // Text reveal animations
+            gsap.utils.toArray('.text-reveal').forEach(element => {
+                gsap.from(element.children, {
+                    y: 100,
+                    opacity: 0,
+                    duration: 1,
+                    stagger: 0.1,
+                    scrollTrigger: {
+                        trigger: element,
+                        start: 'top 80%',
+                        end: 'bottom 20%',
+                        toggleActions: 'play none none reverse'
                     }
-                };
-                
-                // Production Chart
-                const prodCtx = document.getElementById('productionChart');
-                if (prodCtx && prodCtx.getContext) {
-                    new Chart(prodCtx.getContext('2d'), {
-                        type: 'line',
-                        data: {
-                            labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
-                            datasets: [{
-                                data: [350, 365, 370, 380, 390, 395],
-                                borderColor: '#00c896',
-                                backgroundColor: 'rgba(0, 198, 150, 0.1)',
-                                tension: 0.4,
-                                fill: true
-                            }]
-                        },
-                        options: chartConfig
-                    });
-                }
-                
-                // Packaging Chart
-                const packCtx = document.getElementById('packagingChart');
-                if (packCtx && packCtx.getContext) {
-                    new Chart(packCtx.getContext('2d'), {
-                        type: 'bar',
-                        data: {
-                            labels: ['Q1', 'Q2', 'Q3', 'Q4'],
-                            datasets: [{
-                                data: [40, 42, 41, 42],
-                                backgroundColor: 'rgba(0, 61, 122, 0.8)',
-                                borderColor: '#003d7a',
-                                borderWidth: 1
-                            }]
-                        },
-                        options: chartConfig
-                    });
-                }
-                
-                // Sugar Chart
-                const sugarCtx = document.getElementById('sugarChart');
-                if (sugarCtx && sugarCtx.getContext) {
-                    new Chart(sugarCtx.getContext('2d'), {
-                        type: 'doughnut',
-                        data: {
-                            labels: ['Production', 'Capacity'],
-                            datasets: [{
-                                data: [75, 25],
-                                backgroundColor: ['#ff6b35', 'rgba(255, 255, 255, 0.1)'],
-                                borderWidth: 0
-                            }]
-                        },
-                        options: {
-                            ...chartConfig,
-                            cutout: '70%',
-                            scales: {
-                                x: { display: false },
-                                y: { display: false }
-                            }
-                        }
-                    });
-                }
-                }, 500); // Add 500ms delay to ensure canvas elements are fully rendered
+                });
             });
+            
+            // Image reveal animations
+            gsap.utils.toArray('.image-reveal').forEach(element => {
+                gsap.to(element, {
+                    scrollTrigger: {
+                        trigger: element,
+                        start: 'top 80%',
+                        onEnter: () => element.classList.add('active')
+                    }
+                });
+            });
+            
+            // Counter animations
+            gsap.utils.toArray('.counter').forEach(element => {
+                const target = element.innerText;
+                const isDecimal = target.includes('.');
+                const number = parseFloat(target.replace(/[^0-9.]/g, ''));
+                const suffix = target.replace(/[0-9.]/g, '');
+                
+                gsap.from(element, {
+                    innerText: 0,
+                    duration: 2,
+                    ease: 'power2.out',
+                    scrollTrigger: {
+                        trigger: element,
+                        start: 'top 80%'
+                    },
+                    onUpdate: function() {
+                        const value = isDecimal ? 
+                            this.targets()[0].innerText.toFixed(1) : 
+                            Math.floor(this.targets()[0].innerText);
+                        element.innerText = value + suffix;
+                    }
+                });
+            });
+            
+            // Parallax effect
+            gsap.utils.toArray('.parallax').forEach(element => {
+                gsap.to(element, {
+                    y: -100,
+                    ease: 'none',
+                    scrollTrigger: {
+                        trigger: element,
+                        start: 'top bottom',
+                        end: 'bottom top',
+                        scrub: true
+                    }
+                });
+            });
+            
+            // Service cards stagger animation
+            ScrollTrigger.batch('.service-card', {
+                onEnter: batch => gsap.to(batch, {
+                    opacity: 1,
+                    y: 0,
+                    stagger: 0.15,
+                    overwrite: true
+                }),
+                onLeave: batch => gsap.to(batch, {
+                    opacity: 0,
+                    y: 100,
+                    stagger: 0.15,
+                    overwrite: true
+                }),
+                onEnterBack: batch => gsap.to(batch, {
+                    opacity: 1,
+                    y: 0,
+                    stagger: 0.15,
+                    overwrite: true
+                }),
+                onLeaveBack: batch => gsap.to(batch, {
+                    opacity: 0,
+                    y: -100,
+                    stagger: 0.15,
+                    overwrite: true
+                })
+            });
+            
+            // Set initial state
+            gsap.set('.service-card', { opacity: 0, y: 100 });
             
             // Smooth scroll
             document.querySelectorAll('a[href^="#"]').forEach(anchor => {

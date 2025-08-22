@@ -14,9 +14,8 @@ app.use('/api/*', cors())
 app.use('/static/*', serveStatic({ root: './public' }))
 app.use('/assets/*', serveStatic({ root: './public' }))
 
-// Landing page with concept selection
-app.get('/', (c) => {
-  return c.html(`
+// Create concept selection page content
+const conceptSelectionPage = () => `
     <!DOCTYPE html>
     <html lang="en">
     <head>
@@ -92,15 +91,47 @@ app.get('/', (c) => {
                 </div>
                 
                 <div class="mt-16 text-center">
-                    <p class="text-sm text-gray-500">
+                    <p class="text-sm text-gray-500 mb-8">
                         Developed for investor-focused, enterprise-grade corporate communication
                     </p>
+                    
+                    <!-- Vertex Vision Credit -->
+                    <div class="border-t border-gray-200 pt-8">
+                        <p class="text-sm text-gray-600 mb-4">Crafted for GFG by:</p>
+                        <div class="flex items-center justify-center gap-2">
+                            <!-- Vertex Vision Logo -->
+                            <svg class="h-8 w-8" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Stylized V logo -->
+                                <defs>
+                                    <linearGradient id="vertexGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#10B981;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <polygon points="50,20 20,60 35,60 50,40 65,60 80,60" fill="url(#vertexGradient)" />
+                                <polygon points="35,60 50,80 65,60 50,40" fill="url(#vertexGradient)" opacity="0.7" />
+                            </svg>
+                            <span class="text-xl font-semibold bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
+                                Vertex Vision
+                            </span>
+                        </div>
+                        <p class="text-xs text-gray-400 mt-2">Digital Excellence • Strategic Design • Innovation</p>
+                    </div>
                 </div>
             </div>
         </div>
     </body>
     </html>
-  `)
+`
+
+// Landing page - redirect to the new URL
+app.get('/', (c) => {
+  return c.redirect('/vertexvisionconceptsforgfg')
+})
+
+// New URL for concept selection
+app.get('/vertexvisionconceptsforgfg', (c) => {
+  return c.html(conceptSelectionPage())
 })
 
 // Route to different concepts
